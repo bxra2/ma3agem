@@ -1,0 +1,61 @@
+absorber (RADAR)	<b>ماصّة (رادار)</b><br><br>مادة تسبب تحويلاً غير تعاكسيّ لطاقة الموجة الكهرمغنطيسية الصادمة، إلى شكل آخر للطاقة.<br>absorbeur; absorbant<br/><i>ID: 1</i>
+absorptive chaff	<b>عُصافة ماصَّة</b><br><br>عُصافة ماصة مربكة، متكونة من نواقل ناعمة جداً أو من مواد فحمية، أو مواد أخرى، تمتص القدرة الكهرمغنطسية. تُنشر هذه المادة بين الرادار والهدف على شكل غيوم، أو تُنشر بين جهاز الإرسال وجهاز الاستقبال لنظام اتصالات لاسلكيّ.<br>paille absorbante<br/><i>ID: 2</i>
+acceleration (maximum...)	<b>تسارُع (ال..) الأقصى</b><br><br>-<br>accélération maximale<br/><i>ID: 3</i>
+acceleration limiting	<b>تحديد التسارع</b><br><br>تحديد مقدرة تسارع رادار التتبع إلى الحد الأقصى المتوقع من الطائرة المعادية.<br>accélération limitative<br/><i>ID: 4</i>
+acceleration maneuver	<b>مناورة التسارع</b><br><br>-<br>manœuvre d'accélération<br/><i>ID: 5</i>
+accompanying jamming	<b>تشويش مُرافق</b><br><br>-<br>brouillage d'accompagnement<br/><i>ID: 6</i>
+accuracy	<b>دقة</b><br><br>-<br>exactitude; précision<br/><i>ID: 7</i>
+acoustic jamming	<b>تشويش صوتيّ</b><br><br>توليد إشعاعات كهرصوتية لتعطيل العدوّ عن استخدام مشعراته الصوتية، أو لخداع العدوّ في تفسيره للمعطيات المستقلة من هذه المشعرات.<br>brouillage acoustique<br/><i>ID: 8</i>
+acousto-optic receiver	<b>مُستقبل صوتيّ بصريّ</b><br><br>جهاز استقبال .E.W يستخدم صفيفة كاشف ضوئى وعناصر لاسلكية مرافقة.<br>récepteur acousto-optique<br/><i>ID: 9</i>
+acquire	<b>حاز، استحوذ على</b><br><br>-<br>acquérir<br/><i>ID: 10</i>
+acquisition display	<b>عَرْض الحيازة</b><br><br>نظام عرض راداري، مؤلف عادة من شاشات عرض للموقع والمدى والارتفاع، حيث الأهداف المستحوذ عليها معروضة كافة.<br>étalage d'acquisition<br/><i>ID: 11</i>
+acquisition radar	<b>رادار حيازة</b><br><br>رادار يحدد موقع الهدف التقرييّ بدقة، تكفي لتعيين موقع هدف نظام رادار قيادة التيران ذي الهرائيّ الضَّيّق حزمة الإشعاع.<br>radar d'acquisition<br/><i>ID: 12</i>
+active camouflaging interference	<b>تداخُل نشط للتمويه</b><br><br>تداخل راداريّ بسبب إشعاع المشوِّش.<br>interférence active de camouflage<br/><i>ID: 13</i>
+active deceptive jamming	<b>تشويش خادع نشيط</b><br><br>تداخل مضلّل لرادارات التتبع الآليّ.<br>brouillage trompeur actif<br/><i>ID: 14</i>
+active electronic counter measurements (ECM)	<b>إجراءات إلكترونية مضادة نشطة</b><br><br>-<br>CME actif<br/><i>ID: 15</i>
+active electronic warfare	<b>حرب إلكترونية نشطة</b><br><br>توليد ونقل مطاقة كهر مغنطيسية لتعطيل العلو عن استخدام مشعراته، أو أجهزة إرساله الإلكترونية.<br>guerre électronique active<br/><i>ID: 16</i>
+active electro-optics	<b>ضوئيات إلكترونية نشطة</b><br><br>استخدام مرسل أشعة كهرمغنطيسية ضوئية، كجزء من نظام سلاح ضوئيّ.<br>électro-optiques-actives<br/><i>ID: 17</i>
+active homing guidance	<b>توجيه نشط</b><br><br>توجيه قذيفة ناتج عن رادار نشط على القذيفة نفسها، يستخدم لحيازة وتتبع هدف محدَّد، مُزوِّدًا طيران القذيفة بتصحيحات تودي إلى تعامل القذيفة مع الهدف بنجاح.<br>guidage-retour actif<br/><i>ID: 18</i>
+active interference	<b>تداخُل نشط</b><br><br>-<br>interférence active<br/><i>ID: 19</i>
+active jamming	<b>تشويش نشط</b><br><br>-<br>brouillage actif<br/><i>ID: 20</i>
+active misinforming noises	<b>ضجيج مُضلّل تشيط</b><br><br>-<br>bruit actif de faux renseignement<br/><i>ID: 21</i>
+adaptive array	<b>صفيف تكيُّفيّ</b><br><br>-<br>angée adaptatrice<br/><i>ID: 22</i>
+adaptive jamming	<b>تشويش تكيُّفيّ</b><br><br>حماية ذاتية أو دعم ذاتي لتقنية إجراءات إلكترونية مضادة، تجعلها تستجيب بسرعة إلى مَعْلَمَات (بارامترات) التهديد - تضبيط إشارة التشويش نتيجة مراقبة تأثيراته في النظام.<br>brouillage adaptateur<br/><i>ID: 23</i>
+Adcock antenna	<b>هوائيَ أدكوك</b><br><br>هوائيان متعامدان تفصل بينهما مسافة تساوي نصف طول الموجة أو أقل، وموصولان بطور عكسيّ ليصدرا نموذج إشعاع على شكل 8.<br>antenne adcock<br/><i>ID: 24</i>
+adjacent channel (s) blanking	<b>طُمْس قنوات متجاورة</b><br><br>تقنية إجراءات إلكترونية مضادة من شأنها طمس الزاوية المجاورة والمدى وتردد القنوات، بحيث تتيح لعامل الرادار استخدام معلومات الهدف في القناة المرغوبة دون تردً تحت تأثير العبور أو الفيض أو الانهيار.<br>effacement des canaux adjacents<br/><i>ID: 25</i>
+adsorption	<b>امتزاز</b><br><br>التصاق جزيئات مادة غريبة بسطح سائل أو جسم صلب.<br>adsorption<br/><i>ID: 26</i>
+AEGIS	<b>نظام إيجيس</b><br><br>نظام متكامل محمول على الباخرة، يحتوي على حواسيب ورادارات وصواريخ من شأنها تأمين مظلة دفاعية للبواخر. يستطيع هذا النظام آلياً اكتشاف وتتبع وتدمم الأسلحة المحمولة جواً وبحراً والأسلحة المنطلقة من اليابسة، وتعمل رادارات هذا النظام على النطاق (S).<br>AEGIS<br/><i>ID: 27</i>
+aerosol	<b>رَذَاذ</b><br><br>جسيمات دقيقة، صلبة أو سائلة، معلقة في الهواء الجويّ.  يُختار حجم ونوع الجسيم لنشر وامتصاص إشعاع الأهداف من النظم الكهرضوئية. ويمكن لبعض الأنواع امتصاص إشارات الموجات الميكروية.<br>Aérosol<br/><i>ID: 28</i>
+aerosol obscurants	<b>مُعتَّمات رذاذية</b><br><br>وسيط كيميائي (محرض) معلق ل الهواء، يُقلّل من مستوى الطاقة المتاحة لعمل أجهزة التفتيش أو أجهزة تعزيز (تقوية) الرؤية.<br>aérosol obscurcisseur<br/><i>ID: 29</i>
+aerostat	<b>منطاد</b><br><br>سفينة هوائية ذات حاويات مملوءة بغاز أخف من الهواء.<br>aérostat<br/><i>ID: 30</i>
+afterburner	<b>مَضْرَم لاحق</b><br><br>مَضْرَم مساعد مربوط بنهاية أنبوبة الماكينة النقائة، لضخ وقود في غازات المادة الحارة وحرقها، لإعطاء دفع إضافي.<br>brûleur auxiliaire<br/><i>ID: 31</i>
+AGC (feed forward..)	<b>تحكم ذاتي بالكسب للتغذية الأمامية</b><br><br>تقنية نبضة رادار مضادة للإجراءات المضادة (ECCM) تتحكم بزيادة تحميل مكبر الرؤية الناتجة عن إشارات ركام أو تشويش أعرض بكثير من عرض نبضة إشارة الرادار.<br>appui avancé de l'AGC<br/><i>ID: 32</i>
+AGC capture	<b>إمساك التحكم الذاتي بالكسب</b><br><br>-<br>capture de l'AGC<br/><i>ID: 33</i>
+AGC deception	<b>خداع التحكم الذاتي بالكسب</b><br><br>-<br>tromperie de l'AGC<br/><i>ID: 34</i>
+AGC dynamic range control	<b>تحكم بالمدى الحركيّ للتحكم الذاتي بالكسب</b><br><br>تقنية الكترونية مضادة للإجراء المضاد، تستخدم في التحكم الآليّ للمسح المخروطيّ لمستقبل رادار التحكم بالنيران.<br>commande de la portée dynamique de l'AGC<br/><i>ID: 35</i>
+AGC on nearby noise	<b>تحكم ذاتي بالكسب على العجيج المجاور</b><br><br>تقنية تُطبق على رادار التتبع النبضيّ المستخدم لإشارة الضحيج، التي هي قبل وبعد نبضة الإشارة مباشرة، لتتحكم بكسب مكبر في مسار الإشارة في مستقبل الرادار النبضيّ.<br>AGC au bruit voisin<br/><i>ID: 36</i>
+agility (radar)	<b>سرعة الاستجابة (رادار)</b><br><br>قابلية الرادار لتغيم مَعْلَماته (معالم مكوناته) عشوائياً، كالتردد وعرض النبضة وتردد التكرار، دون تخفيض ملحوظ بالأداء التشغيليّ للرادار.<br>agilité (radar)<br/><i>ID: 37</i>
+aided tracking	<b>تتبّع مُسَاعد</b><br><br>وسيلة تتبع هدف في المدى أو\و السرعة والزاوية، بغرض  أن الهدف سيتحرك بمعدل حركة ثابت.<br>traçage assisté<br/><i>ID: 38</i>
+air breathing missile	<b>صاروخ بمدخل هواء</b><br><br>صاروخ مزود بمحرك يتطلب مدخلاً للهواء لاحتراق وقوده، كما هي الحال في المحرك النفاث الضغطيّ، أو المحرك التوربيني، وهو على عكس قذيفة الصاروخ التي تحمل موكسداً يُمكّنها من الحركة بعد الغلاف الجويّ.<br>fusée respiratoire<br/><i>ID: 39</i>
+air defense	<b>دفاع جويّ</b><br><br>إجراءات تضعف من تأثير إجراءات آليات العلو الجوية في الغلاف الجويّ.<br>défense aérienne<br/><i>ID: 40</i>
+air interception	<b>اعتراض جويّ</b><br><br>اعتراض الطائرة الصديقة لطائرة عدوّة.<br>interception aérienne;intervention aérienne<br/><i>ID: 41</i>
+airborne early warning	<b>إنذار مبكّر محمول جوأ</b><br><br>إنذار ممنوح من معطيات مستقبَلة برادار تفتيش بعيد المدى موضوع/موجود بين المنطقة المراد الدفاع عنها، وبين القوة المعادية المهاجمة، ومصمم لإعطاء أطول وقت لرد الفعل الدفاعيّ للقوة الصديقة، مثل نظم الصواريخ أو الطائرات.<br>préavis aéroporté<br/><i>ID: 42</i>
+airborne early warning and control	<b>تحكم وإنذار مبكّر محمول جواً</b><br><br>معطيات مستقبّلة من نظم الاتصالات أو من نظم رادارات التفتيش البعيدة المدى، وموضَّعة بين المنطقة المراد الدفاع عنها وبين القوة المعادية المهاجمة.<br>préavis aéroporté et commandé<br/><i>ID: 43</i>
+airborne intercept equipment	<b>معدات اعتراض محمولة جوا</b><br><br>نظم التحكم بالنيران، وتشمل تجهيزات الرادار، مركّبة لي طائرة اعتراضية، تستخدم للاعتراض الجويّ.<br>équipements d'interception aéroportés<br/><i>ID: 44</i>
+airborne warning and control system (AWACS)	<b>نظام تحكم وإنذار محمول جواً</b><br><br>طائرة ومجموعة مُعَدَّاتها الإلكترونية، تُوفّر التحكم المحمول جواً، والاستطلاع، وقابلية الاتصالات، بغرض الدفاع الاستراتيجيّ وتكتيك العمليات الجوية. .<br>système d'avertissement et de commande aéroporté<br/><i>ID: 45</i>
+aircraft identification	<b>تحديد هوية الطائرة</b><br><br>تقنية حرب إلكترونية، من شأنها استقبال ومراقبة وقياس الإشارة المنعكسة من هدف (طائرة). تسمح هذه التقنية لعامل الرادار بتصنيف أو تحديد نوع الطائرة، بواسطة شكل مميز لصدى الهدف، أو بالتعديلات (التشكيلات) المميزة التي يفرضها الهدف على الإشارة المرتدة.<br>identification de l'avion<br/><i>ID: 46</i>
+aircraft motion deception	<b>خداع حركة الطائرة</b><br><br>تقنية من إجراءات الحرب الإلكترونية المضادة ECM، لتحاشي نظم أسلحة العدو أو التغلب عليها، وذلك بإحداث أخطاء مقصودة في المدى والزاوية.<br>tromperie de mouvement de l'avion<br/><i>ID: 47</i>
+air-to-air missile	<b>صاروخ جَو جَو</b><br><br>إطلاق صاروخ من منصة محمولة جراً على هدف عال فوق السطح.<br>fusée avion-avion<br/><i>ID: 48</i>
+air-to-surface missile	<b>صاروخ جو أرض، صاروخ جو سطح</b><br><br>إطلاق صاروخ من منصة محمولة جواً على هدف أرضيّ.<br>fusée avion-terre<br/><i>ID: 49</i>
+alpha range	<b>مدى ألفا</b><br><br>خاصة رادارية تُحدَّد باكبر مدى مائل بين الرادار والهدف، حيث الهدف ذو المساحة الرادارية المكافئة لمتر مربع واحد يمكن كشفه بواط/ميغاهرتز في بنية تشويش.<br>portée alpha<br/><i>ID: 50</i>
+alternate frequencies (radar)	<b>(ترددات متناوبة (رادار</b><br><br>استخدام ترددين أو أكثر بواسطة رادار تتابعيّ لزيادة احتمالات الكشف في بيئة مشوَّشة.<br>fréquences alternatives (radar)<br/><i>ID: 51</i>
+altitude	<b>ارتفاع</b><br><br>ارتفاع فوق سطح البحر رأسياً.<br>altitude<br/><i>ID: 52</i>
+ambiguity function (radar)	<b>دالة الغموض (رادار)</b><br><br>دالة تصف خرج مستقبل الرادار بالنسبة إلى متغيرين : مدى الهدف وسرعة الهدف. وهي ترسم عادة بالأبعاد الثلاثة : المدى أو الزمن على محور س، والسرعة أو التردد على محور ع، وخرج المستقبل على محور ص.<br>fonction d'ambiguité<br/><i>ID: 53</i>
+amplitude fluctuation	<b>ترجّح الاتساع</b><br><br>تألق (وميض) الإشارة الرادارية.<br>fluctuation d'amplitude<br/><i>ID: 54</i>
+amplitude frequency selection	<b>انتقاء الاتساع والتردد</b><br><br>-<br>sélection de l'amplitude - fréquence<br/><i>ID: 55</i>
+amplitude jamming cancellation	<b>إلغاء اتساع التشويش</b><br><br>-<br>élimination d'amplitude par bruit<br/><i>ID: 56</i>
+amplitude modulation by noise	<b>تضمين الاتساع بالضجيج</b><br><br>إشارة ضجيج تُعدِّل الحامل المرسل اتساعياً يغرض الإجراءات الإلكترونية المضادة (ECM).<br>modulation d'amplitude par brouillage<br/><i>ID: 57</i>
+amplitude modulation by tone	<b>تضمين الاتساع بالنغمة (نبرة الصوت)</b><br><br>تشكيل اتساعيّ لحامل تجهيزات المشرَّش، بواسطة تردد نغمة ضمن مجال التردد الصوتي.<br>modulation d'amplitude par ton<br/><i>ID: 58</i>
+amplitude modulation ECCM logic	<b>تضمين الاتساع المنطقيّ للإلكترونيات المضادة للإجراءات المضادة</b><br><br>-<br>modulation logique d'amplitude de ECCM<br/><i>ID: 59</i>
+amplitude modulation of continuous wave jamming	<b>تضمين الاتساع لموجة التشويش المستمرة</b><br><br>شكل موجة تشويش، تنتج بتشكيل اتساعيّ لحامل بمعدل تكراريّ (تواتري) ثابت.<br>modulation d'amplitude de l'onde continue du brouillage<br/><i>ID: 60</i>
+amplitude modulation/phase modulation (AM/PM) conversion (TWT)	<b>تحويل تضمين الاتساع وتضمين الطور</b><br><br>تغير في زاوية الطور بين إشارة الدخل وإشارة الخرج. تتغير هذه مع مستوى إشارة الدخل في صمام الموجة المسافرة - (TWT)<br>conversion (TWT) de la modulation d'amplitude/modulation de fréquence (AM/PM)<br/><i>ID: 61</i>

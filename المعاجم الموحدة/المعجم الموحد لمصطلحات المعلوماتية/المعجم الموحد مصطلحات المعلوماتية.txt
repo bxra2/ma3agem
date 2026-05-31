@@ -1,0 +1,857 @@
+386 extended mode	<b>نمط ٣٨٦ ممدود</b><br>mode 386 étendu<br/><i>ID: 1</i>
+abnormal end	<b>نهاية غير عادية</b><br>fin anormale<br/><i>ID: 2</i>
+abortion (procedure abortion)	<b>إبطال الإجراء</b><br>abandon<br/><i>ID: 3</i>
+absolute address	<b>عنوان مطلق</b><br>adresse absolue<br/><i>ID: 4</i>
+abstract number	<b>عدد مجرَد</b><br>nombre abstrait<br/><i>ID: 5</i>
+abstract object	<b>موضوع مجرد</b><br>objet abstrait<br/><i>ID: 6</i>
+abstract type	<b>نوع مجرد</b><br>type abstrait<br/><i>ID: 7</i>
+abstraction cycle	<b>دورة التجريد</b><br>cycle d'abstraction<br/><i>ID: 8</i>
+accented letter	<b>حرف منبور، حرف مشكل</b><br>lettre accentuée<br/><i>ID: 9</i>
+access	<b>توصُّل</b><br>accès<br/><i>ID: 10</i>
+access arm	<b>ذراع التوصل</b><br>bras d'accès<br/><i>ID: 11</i>
+access control	<b>ضبط التوصل</b><br>contrôle d'accès<br/><i>ID: 12</i>
+access key (s)	<b>مفتاح التوصل</b><br>dés d'accès<br/><i>ID: 13</i>
+access level	<b>مستوى التوصل</b><br>niveau d'accès<br/><i>ID: 14</i>
+access mechanism	<b>آلية التوصل</b><br>mécanisme d'accès<br/><i>ID: 15</i>
+access method	<b>طريقة التوصل</b><br>méthode d'accès<br/><i>ID: 16</i>
+access mode	<b>نمط التوصل</b><br>mode d'accès<br/><i>ID: 17</i>
+accessibility	<b>قابلية التوصل</b><br>accessibilité<br/><i>ID: 18</i>
+accessor	<b>موصلة، جهاز التوصل</b><br>utilisateur qui accède<br/><i>ID: 19</i>
+accessories	<b>ملحقات، متممات</b><br>accessoires<br/><i>ID: 20</i>
+accumulating counter	<b>عداد التراكم</b><br>totaliseur<br/><i>ID: 21</i>
+accumulator	<b>مركم، مجمِّع</b><br>accumulateur<br/><i>ID: 22</i>
+accuracy	<b>دقة</b><br>exactitude<br/><i>ID: 23</i>
+acknowledge character (ACK)	<b>رمز الإفادة</b><br>caractère accusé de réception<br/><i>ID: 24</i>
+acknowledgement	<b>اعتراف، إفادة (بالتوصل)</b><br>accusé de réception<br/><i>ID: 25</i>
+acquisition	<b>حصول، اقتناء، اكتساب</b><br>acquisition<br/><i>ID: 26</i>
+action	<b>فعل</b><br>action<br/><i>ID: 27</i>
+activation	<b>تنشيط</b><br>activation<br/><i>ID: 28</i>
+active	<b>نشيط</b><br>actif<br/><i>ID: 29</i>
+active processor	<b>معالج نشط</b><br>processeur actif<br/><i>ID: 30</i>
+active windows	<b>نوافذ نشِطة</b><br>fenêtres actives<br/><i>ID: 31</i>
+activity conceptual model	<b>نموذج تصوري للنشاط</b><br>modèle conceptuel d'activité<br/><i>ID: 32</i>
+acyclic	<b>لا دوري</b><br>acyclique<br/><i>ID: 33</i>
+ADA	<b>أدا (لغة برمجة)</b><br>ADA<br/><i>ID: 34</i>
+adaptability	<b>قابلية التكيّف</b><br>adaptabilité<br/><i>ID: 35</i>
+adapter	<b>مكيِّف</b><br>adaptateur<br/><i>ID: 36</i>
+adaptor	<b>مهيِّئة</b><br>adapteur<br/><i>ID: 37</i>
+added value network	<b>شبكة القيمة المضافة</b><br>réseau à valeur ajouté<br/><i>ID: 38</i>
+addend	<b>عدد (ال...) المضاف</b><br>nombre ajouté<br/><i>ID: 39</i>
+add-in memory	<b>ذاكرة إضافية داخلية</b><br>mémoire additionnelle Interne<br/><i>ID: 40</i>
+addition without carry	<b>جمع بلا ترحيل</b><br>addition sans report<br/><i>ID: 41</i>
+addition circuit	<b>دارة الجمع</b><br>circuit d'addition<br/><i>ID: 42</i>
+additional character	<b>حرف إضافي</b><br>caractère supplémentaire<br/><i>ID: 43</i>
+add-on equipment	<b>معدات إضافية</b><br>équipment complémentaire<br/><i>ID: 44</i>
+add-on memory	<b>ذاكرة إضافية خارجية</b><br>mémoire additionnelle externe<br/><i>ID: 45</i>
+address	<b>عنوان</b><br>adresse<br/><i>ID: 46</i>
+address bus	<b>ناقل العناوين</b><br>bus d'adresses<br/><i>ID: 47</i>
+address directory	<b>دليل العناوين</b><br>répertoire d'adresses<br/><i>ID: 48</i>
+address mode	<b>منوال العنونة</b><br>mode d'adressage<br/><i>ID: 49</i>
+address modification	<b>تعديل العنوان</b><br>modification d'adresse<br/><i>ID: 50</i>
+address part	<b>جزء العنوان</b><br>partie adresse<br/><i>ID: 51</i>
+address pin	<b>سن العنوان</b><br>broche d'adresse<br/><i>ID: 52</i>
+address register	<b>مسجِّل العناوين</b><br>registre adresse<br/><i>ID: 53</i>
+address selection	<b>انتقاء العنوان</b><br>sélection d'adresse<br/><i>ID: 54</i>
+address space	<b>حَيّز العنوان</b><br>espace d'adressage<br/><i>ID: 55</i>
+address tracks	<b>مسارات العناوين</b><br>pistes d'adresses<br/><i>ID: 56</i>
+address unit	<b>وحدة العنونة</b><br>unité de calcul d'adresses<br/><i>ID: 57</i>
+addressability	<b>قابلية العنونة</b><br>adressabilité<br/><i>ID: 58</i>
+addressable	<b>قابل للعنونة</b><br>adressable<br/><i>ID: 59</i>
+addressable memory	<b>ذاكرة قابلة للعنونة</b><br>mémoire adressable<br/><i>ID: 60</i>
+addressing	<b>عنونة</b><br>adressage<br/><i>ID: 61</i>
+addressing machine	<b>نظام العنونة</b><br>machine à adresser<br/><i>ID: 62</i>
+addressing system	<b>نظام العنونة</b><br>système d'adressage<br/><i>ID: 63</i>
+addressless	<b>دون عنوان</b><br>sans adresse<br/><i>ID: 64</i>
+adjacency	<b>تجاور</b><br>adjacence<br/><i>ID: 65</i>
+adjacent	<b>مجاور</b><br>adjacent<br/><i>ID: 66</i>
+adjustable	<b>قابل للضبط</b><br>ajustable<br/><i>ID: 67</i>
+adjustment	<b>ضبط</b><br>ajustement réglage<br/><i>ID: 68</i>
+administration	<b>إدارة</b><br>administration<br/><i>ID: 69</i>
+ADP (automatic data processing)	<b>معالجة آلية للمعطيات</b><br>traitement automatique des données<br/><i>ID: 70</i>
+advanced language	<b>لغة متطورة</b><br>langage évolué<br/><i>ID: 71</i>
+alarm	<b>إنذار</b><br>alarme<br/><i>ID: 72</i>
+alert system	<b>نظام تنبيه</b><br>système d'alerte<br/><i>ID: 73</i>
+algorithm	<b>خوارزمية</b><br>algorithme<br/><i>ID: 74</i>
+alias	<b>بديل (إسم مستعار)</b><br>pseudonyme<br/><i>ID: 75</i>
+aligner	<b>مصفِّفة</b><br>dispositif d'alignement<br/><i>ID: 76</i>
+alignment	<b>تصفيف، محاذاة</b><br>alignement<br/><i>ID: 77</i>
+alignment chart	<b>مخطط التصفيف</b><br>normographe<br/><i>ID: 78</i>
+allocation	<b>تخصيص</b><br>allocation<br/><i>ID: 79</i>
+alphabet	<b>أبجدية، حروف (ال...) الهجائية</b><br>alphabet<br/><i>ID: 80</i>
+alphabetic	<b>أبجدى</b><br>alphabétique<br/><i>ID: 81</i>
+alphanumeric	<b>أيجدي رقمي، أبجدي عددي</b><br>alphanumérique<br/><i>ID: 82</i>
+alternating	<b>تناوب</b><br>alternance<br/><i>ID: 83</i>
+ALU: arithmetic logical unit	<b>وحدة الحساب والمنطق</b><br>UAL<br/><i>ID: 84</i>
+ambient	<b>مُحيط (وسط محيط)</b><br>ambiant<br/><i>ID: 85</i>
+ambiguity	<b>اشتباه، التباس</b><br>ambiguité<br/><i>ID: 86</i>
+ambiguity error	<b>خطأ التباسي</b><br>erreur d'ambiguité<br/><i>ID: 87</i>
+amendment file	<b>ملف التعديلات</b><br>fichier movement<br/><i>ID: 88</i>
+amphibolous	<b>ملتبس، مبهم</b><br>ambigu<br/><i>ID: 89</i>
+amplifier	<b>مضخّم</b><br>amplifier<br/><i>ID: 90</i>
+analog	<b>تماثلي</b><br>analogique<br/><i>ID: 91</i>
+analog input	<b>مُدْخَل تماثلي</b><br>entrée analogique<br/><i>ID: 92</i>
+analog model	<b>نموذج تماثلي</b><br>modèle analogique<br/><i>ID: 93</i>
+analysis	<b>تحليل</b><br>analyse<br/><i>ID: 94</i>
+analysis method	<b>طريقة تحليل</b><br>méthode d'analyse<br/><i>ID: 95</i>
+analyst	<b>محلل</b><br>analyste<br/><i>ID: 96</i>
+analytic approach	<b>مقاربة تحليلية، مدخل تحليلي</b><br>approche analytique<br/><i>ID: 97</i>
+analyzer	<b>محلل</b><br>analyseur<br/><i>ID: 98</i>
+ancillary equipment	<b>معدات مساعدة</b><br>matériel auxiliaire<br/><i>ID: 99</i>
+and	<b>و، عطف منطقي</b><br>et<br/><i>ID: 100</i>
+and gate	<b>بوابة عطف</b><br>porte and (et)<br/><i>ID: 101</i>
+anomaly	<b>عائق، شذوذ</b><br>anomalie<br/><i>ID: 102</i>
+anti-blocking	<b>مانع التكتل</b><br>anti-blocage<br/><i>ID: 103</i>
+anticipation	<b>توقع</b><br>anticipation<br/><i>ID: 104</i>
+antiglare	<b>مانع التوهج</b><br>antireflet<br/><i>ID: 105</i>
+antijamming	<b>مانع الازدحام</b><br>antibourrage<br/><i>ID: 106</i>
+aperiodic	<b>لا دوري</b><br>apériodique<br/><i>ID: 107</i>
+aperture	<b>فتحة</b><br>ouverture; fenêtre<br/><i>ID: 108</i>
+apostrophe	<b>فاصلة عليا</b><br>apostrophe<br/><i>ID: 109</i>
+appendix	<b>ملحق</b><br>appendice<br/><i>ID: 110</i>
+applicability	<b>قابلية التطبيق</b><br>applicabilité<br/><i>ID: 111</i>
+application	<b>تطبيق</b><br>application<br/><i>ID: 112</i>
+application field	<b>حقل التطبيق</b><br>domaine d'application<br/><i>ID: 113</i>
+application library	<b>مكتبة التطبيقات</b><br>bibliotheque d'application<br/><i>ID: 114</i>
+application software	<b>برمجيات التطبيقات</b><br>logiciel applicatif<br/><i>ID: 115</i>
+appreciation phase	<b>طور التقدير</b><br>phase d'appréciation<br/><i>ID: 116</i>
+approach	<b>مقاربة، مَدْخَل</b><br>approche<br/><i>ID: 117</i>
+approximation	<b>تقريب</b><br>approximation<br/><i>ID: 118</i>
+aptitude	<b>قابلية</b><br>aptitude<br/><i>ID: 119</i>
+architecture	<b>بنية</b><br>architecture<br/><i>ID: 120</i>
+archive	<b>محفوظات (ربائد)</b><br>archive<br/><i>ID: 121</i>
+archive file	<b>ملف المحفوظات</b><br>fichier archive<br/><i>ID: 122</i>
+area	<b>منطقة</b><br>zone<br/><i>ID: 123</i>
+argument	<b>حجّة، متغير الدالة</b><br>argument<br/><i>ID: 124</i>
+arrange (to)	<b>نظّم، رئَّب</b><br>disposer; arranger<br/><i>ID: 125</i>
+array	<b>جدول (صفيفة)</b><br>table<br/><i>ID: 126</i>
+arrow	<b>سهْم</b><br>flèche<br/><i>ID: 127</i>
+artificial	<b>اصطناعي</b><br>artificiel<br/><i>ID: 128</i>
+artificial entity	<b>وحدة اصطناعية</b><br>entité artificielle<br/><i>ID: 129</i>
+artificial intelligence	<b>ذكاء اصطناعي</b><br>intelligence artificielle<br/><i>ID: 130</i>
+artificial language	<b>لغة اصطناعية</b><br>langage artificiel<br/><i>ID: 131</i>
+ascending order	<b>ترتيب تصاعدي</b><br>ordre ascendant<br/><i>ID: 132</i>
+assembler	<b>مجمِّع</b><br>assembleur<br/><i>ID: 133</i>
+assembly	<b>تجميع</b><br>assemblage<br/><i>ID: 134</i>
+assignment	<b>تخصيص، تعيين (إعطاء قيمة لمتغير)</b><br>affectation<br/><i>ID: 135</i>
+association	<b>ارتباط</b><br>association<br/><i>ID: 136</i>
+associative	<b>ترابطي</b><br>associatif<br/><i>ID: 137</i>
+associative memory	<b>ذاكرة ترابطية</b><br>mémoire associative<br/><i>ID: 138</i>
+associative searching	<b>بحث ترابطي</b><br>recherche associative<br/><i>ID: 139</i>
+assumed	<b>مفترَض</b><br>supposé<br/><i>ID: 140</i>
+assumed option	<b>خيار ضمني</b><br>option par défaut<br/><i>ID: 141</i>
+asterisk	<b>نجمة</b><br>astérisque<br/><i>ID: 142</i>
+asymmetrical	<b>لا تناظري</b><br>asymétrique<br/><i>ID: 143</i>
+asynchronous	<b>لا متزامن</b><br>asynchrone<br/><i>ID: 144</i>
+asynchronous mode	<b>منوال لا تزامني</b><br>mode asynchrone<br/><i>ID: 145</i>
+attached processor	<b>معالج مساعد، معالج إضافي</b><br>processeur auxiliaire<br/><i>ID: 146</i>
+attendance card	<b>بطاقة حضور، بطاقة دوام</b><br>carte de pointage<br/><i>ID: 147</i>
+attended operation	<b>تشغيل مراقب</b><br>fonctionnement sous surveillance<br/><i>ID: 148</i>
+attended station	<b>محطة مراقبة (عليها عامل أو رقيب)</b><br>poste surveillé<br/><i>ID: 149</i>
+attenuation	<b>تخفيف</b><br>atténuation<br/><i>ID: 150</i>
+attribute	<b>خاصية</b><br>attribut<br/><i>ID: 151</i>
+audible alarm	<b>تنبيه صوتي</b><br>alarme sonore<br/><i>ID: 152</i>
+audio	<b>سمعي</b><br>audio<br/><i>ID: 153</i>
+audit list	<b>قائمة المراجعة</b><br>liste de contrôle<br/><i>ID: 154</i>
+auditing	<b>تدقيق</b><br>audit<br/><i>ID: 155</i>
+authentification	<b>توثيق</b><br>authentification<br/><i>ID: 156</i>
+authorized user	<b>مُسْتَخْدِم مرخَّص له</b><br>utilisateur autorisé<br/><i>ID: 157</i>
+auto correction	<b>تصحيح ذاتي</b><br>autocorrection<br/><i>ID: 158</i>
+auto switch	<b>محول تلقائي</b><br>auto commutateur<br/><i>ID: 159</i>
+auto-answering	<b>إجابة آلية</b><br>réponse automatique<br/><i>ID: 160</i>
+auto-call	<b>نداء آلي</b><br>appel automatique<br/><i>ID: 161</i>
+auto-indexing	<b>فهرسة آلية</b><br>indexation automatique<br/><i>ID: 162</i>
+auto-load	<b>تحميل تلقائي</b><br>chargement automatique<br/><i>ID: 163</i>
+auto-loader	<b>محمِّل تلقائي</b><br>chargeur automatique<br/><i>ID: 164</i>
+automate (to)	<b>شغَل آلياً</b><br>automate<br/><i>ID: 165</i>
+automated	<b>إدارة مسيّرة آلياً</b><br>management gestion automatisée<br/><i>ID: 166</i>
+automatic	<b>آلي</b><br>automatique<br/><i>ID: 167</i>
+automatic error detection	<b>كشف آلي للأخطاء</b><br>détection automatique d'erreur<br/><i>ID: 168</i>
+automatic interrupt	<b>انقطاع آلي</b><br>interruption automatique<br/><i>ID: 169</i>
+automatic line numbering	<b>ترقيم آلي للسطور</b><br>numération automatique des lignes<br/><i>ID: 170</i>
+automatic line selection	<b>انتقاء آلي للسطور</b><br>sélection automatique des lignes<br/><i>ID: 171</i>
+automatic quality control	<b>مراقبة آلية للجودة</b><br>contrôle automatique de qualité<br/><i>ID: 172</i>
+automatical tools	<b>أدوات آلية</b><br>outils automatiques<br/><i>ID: 173</i>
+automation	<b>تشغيل آلي</b><br>automation<br/><i>ID: 174</i>
+automatism	<b>آلية</b><br>automatisme<br/><i>ID: 175</i>
+automatization	<b>تشغيل آلي</b><br>automatisation<br/><i>ID: 176</i>
+autonomous	<b>مستقل</b><br>autonome<br/><i>ID: 177</i>
+auto-start	<b>بداية ذاتية</b><br>démarrage automatique<br/><i>ID: 178</i>
+auto-teller	<b>صرافة آلية</b><br>guichet automatique<br/><i>ID: 179</i>
+auxiliary	<b>مساعد</b><br>auxiliaire<br/><i>ID: 180</i>
+availability	<b>إتاحة</b><br>disponibilité<br/><i>ID: 181</i>
+average	<b>متوسط</b><br>moyen<br/><i>ID: 182</i>
+awaiting	<b>انتظار</b><br>attente<br/><i>ID: 183</i>
+awaiting repair time	<b>زمن الانتظار للإصلاح</b><br>temps de dépannage<br/><i>ID: 184</i>
+axiom	<b>مُسلَّمة، بديهية</b><br>axiome<br/><i>ID: 185</i>
+AZERTY (keyboard)	<b>أزرتي (لوحة مفاتيح للنظام الفرنسي)</b><br>AZERTY<br/><i>ID: 186</i>
+backing file (backup file)	<b>ملف احتياطي، ملف مساند</b><br>fichier de sécurité<br/><i>ID: 187</i>
+backup	<b>احتياطي</b><br>sauvegarde<br/><i>ID: 188</i>
+backward sort	<b>ترتيب تنازلي، فرز تنازلي</b><br>tri décroissant<br/><i>ID: 189</i>
+bad block	<b>تجميعة تالفة</b><br>mauvais bloc<br/><i>ID: 190</i>
+badge	<b>بطاقة</b><br>badge<br/><i>ID: 191</i>
+balanced	<b>متوازن</b><br>équilibré<br/><i>ID: 192</i>
+balanced mode	<b>نمط متوازن</b><br>mode balancé<br/><i>ID: 193</i>
+band	<b>نطاق</b><br>bande<br/><i>ID: 194</i>
+bank teller's machine	<b>صرَّافة آلية</b><br>guichet automatique<br/><i>ID: 195</i>
+bar code	<b>شفرة أعمدة</b><br>code à barres<br/><i>ID: 196</i>
+base address	<b>عنوان أساسي</b><br>adresse de base<br/><i>ID: 197</i>
+base register	<b>سجل أساسي</b><br>registre de base<br/><i>ID: 198</i>
+BASIC	<b>بيسك (لغة برمجة )</b><br>BASIC<br/><i>ID: 199</i>
+batch	<b>دفعة</b><br>lot<br/><i>ID: 200</i>
+batch mode	<b>نمط دُفمي</b><br>mode par lots<br/><i>ID: 201</i>
+batch processing	<b>معالجة بالدفعات</b><br>traitement par lot<br/><i>ID: 202</i>
+batching	<b>تجميع</b><br>groupement<br/><i>ID: 203</i>
+BCD (binary coded decimal)	<b>عشري (ال...) المشفر ثنائيا</b><br>BCD<br/><i>ID: 204</i>
+beat	<b>خفقة</b><br>battement<br/><i>ID: 205</i>
+beep	<b>صفير</b><br>bip<br/><i>ID: 206</i>
+beeper	<b>منبّة</b><br>avertisseur<br/><i>ID: 207</i>
+behavior	<b>سُلوك</b><br>comportement<br/><i>ID: 208</i>
+bell-character	<b>حرف جرسي، حرف تنبيه</b><br>caractère appel attention<br/><i>ID: 209</i>
+belt printer	<b>طابعة حزامية (ذات سير)</b><br>imprimante courroie<br/><i>ID: 210</i>
+benchmark	<b>أساس المقارنة، نقطة إسناد</b><br>évaluation comparative<br/><i>ID: 211</i>
+benchmark program	<b>برنامج مقارنة</b><br>programme d'évaluation comparative<br/><i>ID: 212</i>
+bidirectional	<b>ثنائي الأتجاه</b><br>bidirectionnel<br/><i>ID: 213</i>
+bilevel system	<b>نظام ثنائي المستوى</b><br>système à deux niveaux<br/><i>ID: 214</i>
+bimagnetic	<b>ثنائي المغنطة</b><br>bimagnétique<br/><i>ID: 215</i>
+bin	<b>خانة</b><br>case<br/><i>ID: 216</i>
+binary	<b>ثنائي</b><br>binaire<br/><i>ID: 217</i>
+binary (pure-)	<b>ثنائي محض</b><br>pure binaire<br/><i>ID: 218</i>
+binary carry	<b>مرحل ثنائي</b><br>report binaire<br/><i>ID: 219</i>
+binary cell	<b>خلية ثنائية</b><br>cellule binaire<br/><i>ID: 220</i>
+binary chain	<b>سلسلة ثنائية</b><br>chaîne binaire<br/><i>ID: 221</i>
+binary chop sorting	<b>فرز بالتقسيم الثنائي</b><br>tri par division binaire<br/><i>ID: 222</i>
+binary complement	<b>مكمّل ثنائي</b><br>complément binaire<br/><i>ID: 223</i>
+binary counter	<b>عدّاد ثنائي</b><br>compteur binaire<br/><i>ID: 224</i>
+binary digit (bit)	<b>ثنائية</b><br>chiffre binaire<br/><i>ID: 225</i>
+bınary numbering system	<b>نظام الترقيم الثنائي</b><br>système de numération binaire<br/><i>ID: 226</i>
+binary relational formalism	<b>شكلية ترابطية ثنائية</b><br>formalisme relationnel binaire<br/><i>ID: 227</i>
+binary shift	<b>إزاحة ثنائية</b><br>décalage binaire<br/><i>ID: 228</i>
+binary to decimal conversion	<b>تحويل الثنائي إلى العشري</b><br>conversion binaire décimal<br/><i>ID: 229</i>
+binary tree	<b>شجرة ثنائية</b><br>arbre binaire<br/><i>ID: 230</i>
+bind (to)	<b>رَبَطَ</b><br>attacher<br/><i>ID: 231</i>
+bistable	<b>ثنائي الاستقرار</b><br>bistable<br/><i>ID: 232</i>
+bit	<b>ثنائية</b><br>bit<br/><i>ID: 233</i>
+bit oriented	<b>موَجَّه بالثنائيات</b><br>travail au niveau bit<br/><i>ID: 234</i>
+bit parity	<b>تكافؤ الثنائيات</b><br>bit de parité<br/><i>ID: 235</i>
+bit rate	<b>معدّل الثنائيات</b><br>taux moyen de bit<br/><i>ID: 236</i>
+bit traffic	<b>حركة الثنائيات</b><br>circulation de bits<br/><i>ID: 237</i>
+bitmap	<b>خريطة الثنائيات</b><br>matrice de bits; bitmap<br/><i>ID: 238</i>
+blank	<b>فراغ</b><br>blanc<br/><i>ID: 239</i>
+blank form	<b>استمارة خالية</b><br>forme vierge<br/><i>ID: 240</i>
+blank medium	<b>وسط خال</b><br>support vierge<br/><i>ID: 241</i>
+blinking	<b>وميض</b><br>dignotement<br/><i>ID: 242</i>
+block	<b>كتلة، تجميعة</b><br>bloc<br/><i>ID: 243</i>
+block diagram	<b>مخطط تجميعي</b><br>ordinogramme<br/><i>ID: 244</i>
+block format	<b>صيغة التجميعة, نسق التجميعية</b><br>format du bloc<br/><i>ID: 245</i>
+block input	<b>تجميعة المدخلات</b><br>bloc entrée<br/><i>ID: 246</i>
+block length	<b>طول التجميعة، طول الكتلة</b><br>longueur du bloc<br/><i>ID: 247</i>
+block mark	<b>علامة التجميعة، علامة الكتلة</b><br>marque de bloc<br/><i>ID: 248</i>
+block mode oriented device	<b>جهاز موجه بنمط التجميعات</b><br>terminal fonctionnant par blocs<br/><i>ID: 249</i>
+block multiplexor	<b>وحدة الاتصال المتعدد بالكتل</b><br>multiplexeur par blocs<br/><i>ID: 250</i>
+block size	<b>حجم التجميعة</b><br>taille de bloc<br/><i>ID: 251</i>
+block sort	<b>فرز تجميعي</b><br>tri par bloc<br/><i>ID: 252</i>
+block transfer	<b>نقل تجميعي</b><br>transfert de bloc<br/><i>ID: 253</i>
+blockette	<b>تجميعة مصغرة</b><br>bloquette<br/><i>ID: 254</i>
+blocking	<b>تجميع</b><br>groupage<br/><i>ID: 255</i>
+blocking factor	<b>عامل التكتل، عامل التجميع</b><br>facteur de groupage<br/><i>ID: 256</i>
+bold	<b>بين، مُظْهَر</b><br>gras<br/><i>ID: 257</i>
+bold print	<b>طبع بالحرف المُظْهَر</b><br>impression en caractère gras<br/><i>ID: 258</i>
+booking console	<b>طرفية الحجز</b><br>console deréservation<br/><i>ID: 259</i>
+boolean algebra	<b>جبر بولياني</b><br>algèbre de Boole<br/><i>ID: 260</i>
+boolean expression	<b>تعبير بولياني</b><br>expression booléenne<br/><i>ID: 261</i>
+bootstrapping	<b>تمهيد التشغيل</b><br>auto-amorçage<br/><i>ID: 262</i>
+bottom line	<b>سطر سفلي</b><br>ligne Inférieure<br/><i>ID: 263</i>
+bottom of page	<b>أسفل الصفحة</b><br>pied de page<br/><i>ID: 264</i>
+bottom up analysis	<b>تحليل تصاعدي</b><br>analyse ascendante<br/><i>ID: 265</i>
+boundary	<b>حدّ</b><br>limite<br/><i>ID: 266</i>
+brace	<b>حاصرة</b><br>accolade<br/><i>ID: 267</i>
+branch address	<b>عنوان التفرُّع</b><br>adresse de branchement<br/><i>ID: 268</i>
+branch point	<b>نقطة التفرُّع</b><br>point de branchement<br/><i>ID: 269</i>
+branching (multiway; n way)	<b>تَفَرُّع متعدد</b><br>aiguille; multiple; à n voies<br/><i>ID: 270</i>
+break down	<b>عَطَل</b><br>panne<br/><i>ID: 271</i>
+break point	<b>نقطة الانقطاع</b><br>point d'arrêt; rupture<br/><i>ID: 272</i>
+brightness	<b>سُطوع</b><br>luminosité<br/><i>ID: 273</i>
+broadcasting	<b>بث، إذاعة</b><br>diffusion<br/><i>ID: 274</i>
+broken tape indicator	<b>مؤشر انقطاع الشريط</b><br>indicateur de rupture de bande<br/><i>ID: 275</i>
+buffer	<b>وسيط</b><br>tampon<br/><i>ID: 276</i>
+buffer technique	<b>فنيات الوسائط, فنيات المنطقة الوسيطة</b><br>technique du tampon<br/><i>ID: 277</i>
+buffer zone	<b>منطقة انتقالية</b><br>tampon<br/><i>ID: 278</i>
+bug	<b>خطأ</b><br>erreur<br/><i>ID: 279</i>
+bug ridden	<b>محشو بالأخطاء</b><br>beaucoup d'erreurs<br/><i>ID: 280</i>
+bug shooting	<b>كشف الأخطاء</b><br>mise au point<br/><i>ID: 281</i>
+bug-free	<b>خال من الأخطاء</b><br>sans erreurs<br/><i>ID: 282</i>
+built in	<b>مضمّن</b><br>incorporé<br/><i>ID: 283</i>
+built-in check	<b>فحص داخلي للمراقبة</b><br>fonction de contrôle incorporé<br/><i>ID: 284</i>
+bulk storage	<b>تخزين ضخم</b><br>stockage de masse<br/><i>ID: 285</i>
+bus	<b>ناقل</b><br>bus<br/><i>ID: 286</i>
+business data processing	<b>معالجة البيانات الإدارية</b><br>traitement de données de gestion<br/><i>ID: 287</i>
+busy	<b>مشغول</b><br>occupé<br/><i>ID: 288</i>
+busy loop	<b>حلقة انشغال</b><br>boucle d'attente active<br/><i>ID: 289</i>
+button	<b>زر</b><br>bouton<br/><i>ID: 290</i>
+by default	<b>بالعدم</b><br>par défaut<br/><i>ID: 291</i>
+byte addressable	<b>قابل للعنونة بالثمانيات</b><br>adressable par octet<br/><i>ID: 292</i>
+cable	<b>حبل، حزمة، أسلاك، موصل</b><br>câble<br/><i>ID: 293</i>
+cabling	<b>ربط بالموصلات</b><br>cablage<br/><i>ID: 294</i>
+cache memory	<b>ذاكرة وسيطة، ذاكرة بينية</b><br>mémoire cache; antémémoire<br/><i>ID: 295</i>
+calculating machine	<b>آلة حاسبة</b><br>machine à calculer<br/><i>ID: 296</i>
+calculator	<b>حاسبة</b><br>calculateur<br/><i>ID: 297</i>
+call	<b>استدعاء، نداء</b><br>appel<br/><i>ID: 298</i>
+call by reference	<b>استدعاء بالإسناد</b><br>passage par référence<br/><i>ID: 299</i>
+call by value	<b>استدعاء بالقيمة</b><br>passage par valeur<br/><i>ID: 300</i>
+call instruction	<b>تعليمة الاستدعاء</b><br>instruction d'appel<br/><i>ID: 301</i>
+calling protocol	<b>مراسم الاستدعاء (أو النداء)</b><br>protocole d'appel<br/><i>ID: 302</i>
+calling sequence	<b>متتالية الاستدعاء</b><br>séquence d'appel<br/><i>ID: 303</i>
+cancelling	<b>إلغاء</b><br>annulation<br/><i>ID: 304</i>
+capability	<b>إمكانية</b><br>possibilité<br/><i>ID: 305</i>
+capacity	<b>سعة</b><br>capacité<br/><i>ID: 306</i>
+capstan	<b>رَحَويّة</b><br>cabestan<br/><i>ID: 307</i>
+carbon paper	<b>ورق كربوني</b><br>papier carboné<br/><i>ID: 308</i>
+carbon ribbon	<b>شريط كربوني</b><br>ruban-carboné<br/><i>ID: 309</i>
+card	<b>بطاقة</b><br>carte<br/><i>ID: 310</i>
+card back	<b>ظهر البطاقة</b><br>verso de la carte<br/><i>ID: 311</i>
+card chips	<b>فتات التثقيب</b><br>confetti<br/><i>ID: 312</i>
+card design	<b>تصميم البطاقة</b><br>dessin de carte<br/><i>ID: 313</i>
+card jam	<b>لصَبُ البطاقات، تلبَك البطاقات</b><br>bourrage de cartes<br/><i>ID: 314</i>
+card layout	<b>تخطيط البطاقة</b><br>dessin de la carte<br/><i>ID: 315</i>
+card loader	<b>محمِّل البطاقات</b><br>chargeur de cartes<br/><i>ID: 316</i>
+card punch	<b>مثقبة البطاقات</b><br>perforateur de carte<br/><i>ID: 317</i>
+card reader	<b>قارئة البطاقات</b><br>lecteur de cartes<br/><i>ID: 318</i>
+card sorter	<b>فارزة البطاقات</b><br>trieuse de cartes<br/><i>ID: 319</i>
+card stacker	<b>جيب استقبال البطاقات</b><br>case de réception des cartes<br/><i>ID: 320</i>
+card track	<b>مسار البطاقات</b><br>piste de la carte<br/><i>ID: 321</i>
+card verifier	<b>مدقق البطاقات</b><br>vérificatrice de cartes<br/><i>ID: 322</i>
+card weight	<b>مُثَقّلة البطاقات</b><br>presse-cartes<br/><i>ID: 323</i>
+card wreck	<b>لصَبُ البطاقات، تلبّك البطاقات</b><br>bourrage de cartes<br/><i>ID: 324</i>
+cardinality	<b>عدد عناصر</b><br>cardinalité<br/><i>ID: 325</i>
+cardless	<b>بلا بطاقة، دون بطاقة</b><br>sans cartes<br/><i>ID: 326</i>
+carriage return	<b>عودة رأس الطباعة</b><br>retour à la ligne<br/><i>ID: 327</i>
+carrier	<b>حاملة</b><br>support<br/><i>ID: 328</i>
+carry	<b>ترحيل</b><br>report<br/><i>ID: 329</i>
+cartridge	<b>كنانة</b><br>cartouche<br/><i>ID: 330</i>
+cascade control	<b>ضبط متسلسل، تحكم متعاقب</b><br>régulation en cascade<br/><i>ID: 331</i>
+casting-out-nine	<b>إسقاط التسعات</b><br>preuve par neuf<br/><i>ID: 332</i>
+catalog(ue)	<b>فهرس</b><br>catalogue<br/><i>ID: 333</i>
+category	<b>طائفة</b><br>catégorie<br/><i>ID: 334</i>
+catena	<b>سَلْسَلَة</b><br>chaîne<br/><i>ID: 335</i>
+cell	<b>خلية</b><br>cellule<br/><i>ID: 336</i>
+center	<b>مركز</b><br>centre<br/><i>ID: 337</i>
+center data processing	<b>مركز معالجة البيانات</b><br>centre de traitement des données<br/><i>ID: 338</i>
+centering	<b>ضبط المركز</b><br>centrage<br/><i>ID: 339</i>
+central	<b>مركزي</b><br>central<br/><i>ID: 340</i>
+central processor	<b>معالج مركزي</b><br>processeur central<br/><i>ID: 341</i>
+central terminal	<b>طرفية مركزية</b><br>terminal central<br/><i>ID: 342</i>
+central unit	<b>وحدة مركزية</b><br>unité centrale<br/><i>ID: 343</i>
+centralized control	<b>ضبط مركزي</b><br>commandes centralisées<br/><i>ID: 344</i>
+chad	<b>فتات</b><br>confetti<br/><i>ID: 345</i>
+chain	<b>سلْسَلَة</b><br>chaîne<br/><i>ID: 346</i>
+chain files	<b>ملفات مترابطة</b><br>fichiers chaînés<br/><i>ID: 347</i>
+chain printer	<b>طابعة ذات سلسلة</b><br>Imprimante à chaîne<br/><i>ID: 348</i>
+chained records	<b>سجلات مترابطة</b><br>enregistrements chaînes<br/><i>ID: 349</i>
+chaining	<b>سلْسَلَة</b><br>enchaînement<br/><i>ID: 350</i>
+change file	<b>ملف التعديلات</b><br>fichier de mouvement<br/><i>ID: 351</i>
+channel	<b>قناة</b><br>canal<br/><i>ID: 352</i>
+channel adapter	<b>مُوفق القناة, مهايئ القناة</b><br>adaptateur de canal<br/><i>ID: 353</i>
+channel capacity	<b>سعة القناة</b><br>capacité d'un canal<br/><i>ID: 354</i>
+channel selector	<b>منتقي القناة</b><br>sélecteur de canaux<br/><i>ID: 355</i>
+character	<b>حرف، رمز</b><br>caractère<br/><i>ID: 356</i>
+character design	<b>تصميم الرموز</b><br>dessin de caractères<br/><i>ID: 357</i>
+character field	<b>حقل حرفي</b><br>champs type caractère<br/><i>ID: 358</i>
+character generator	<b>مولّد الرموز</b><br>générateur de caractères<br/><i>ID: 359</i>
+character oriented machine	<b>آلة موجّهة بالرموز</b><br>machine à caractères<br/><i>ID: 360</i>
+character pitch	<b>تباعد الرموز</b><br>entraxe de caractères<br/><i>ID: 361</i>
+character position	<b>موضع الرموز</b><br>position caractère<br/><i>ID: 362</i>
+character reader	<b>قارئة حروف</b><br>lecteur de caractère<br/><i>ID: 363</i>
+character reader magnetic ink	<b>قارئة رموز الحبر المغناطيسى</b><br>lecteur de caractère à encre magnétique<br/><i>ID: 364</i>
+character reader optical	<b>قارئة ضوئية للرموز</b><br>lecteur optique de caractère<br/><i>ID: 365</i>
+character recognition	<b>تعرف الرموز</b><br>reconnaissance des caractère<br/><i>ID: 366</i>
+character set	<b>مجموعة حروف، مجموعة رموز</b><br>jeu de caractères<br/><i>ID: 367</i>
+character string	<b>سلسلة حروف</b><br>chaîne de caractères<br/><i>ID: 368</i>
+character style	<b>طراز الرموز</b><br>style des caractères<br/><i>ID: 369</i>
+character subset	<b>مجموعة فرعية للرموز</b><br>jeu partiel de caractères<br/><i>ID: 370</i>
+character wheel	<b>عجلة رموز</b><br>roue d'imprelli<br/><i>ID: 371</i>
+characteristics	<b>مميزات</b><br>caractéristiques<br/><i>ID: 372</i>
+chart	<b>مخطط</b><br>diagramme<br/><i>ID: 373</i>
+check	<b>تأشير، فحص</b><br>contrôle; vérification<br/><i>ID: 374</i>
+check bit	<b>ثنائية الفحص</b><br>bit de contrôle<br/><i>ID: 375</i>
+check character	<b>حرف الفحص</b><br>caractère de contrôle<br/><i>ID: 376</i>
+check digit	<b>رقم الفحص</b><br>digit de contrôle<br/><i>ID: 377</i>
+check indicator	<b>مُؤشِّر الفحص</b><br>indicateur de contrôle<br/><i>ID: 378</i>
+check list	<b>قائمة الفحص</b><br>liste de contrôle<br/><i>ID: 379</i>
+check sum	<b>مجموع للفحص</b><br>total de contrôle<br/><i>ID: 380</i>
+checking	<b>فحص</b><br>contrôle; vérification<br/><i>ID: 381</i>
+checking out	<b>تحميص</b><br>mise au point<br/><i>ID: 382</i>
+checking program	<b>برنامج الفحص</b><br>programme de contrôle<br/><i>ID: 383</i>
+check-square	<b>خاانة التأشير</b><br>case de pointage<br/><i>ID: 384</i>
+choice	<b>اختيار</b><br>choix<br/><i>ID: 385</i>
+cipher	<b>صِفْر</b><br>zéro<br/><i>ID: 386</i>
+circuit	<b>دارة</b><br>circuit<br/><i>ID: 387</i>
+circular shift	<b>إزاحة دائرية</b><br>décalage circulaire<br/><i>ID: 388</i>
+CISC (Complex instruction set computer)	<b>حاسوب ذو مجموعة تعليمات مركبة</b><br>ordinateur à jeu d'instruction complexe<br/><i>ID: 389</i>
+class	<b>صنف، فصيلة</b><br>classe<br/><i>ID: 390</i>
+class type	<b>نوع الصنف</b><br>type de classe<br/><i>ID: 391</i>
+classification	<b>تصنيف</b><br>classification<br/><i>ID: 392</i>
+clause	<b>فقرة</b><br>clause<br/><i>ID: 393</i>
+clear	<b>محو</b><br>effacement<br/><i>ID: 394</i>
+click (to)	<b>نَقَرَ</b><br>diquer<br/><i>ID: 395</i>
+client	<b>زبون</b><br>client<br/><i>ID: 396</i>
+clock	<b>ساعة</b><br>horloge<br/><i>ID: 397</i>
+closed loop	<b>حلقة مغلقة</b><br>boucle fermée<br/><i>ID: 398</i>
+closed system	<b>نظام مغلق</b><br>système fermé<br/><i>ID: 399</i>
+closure	<b>إغلاق، إقفال، إنهاء</b><br>fermeture<br/><i>ID: 400</i>
+cluster	<b>حشد، عنقود</b><br>grappe<br/><i>ID: 401</i>
+coaxial	<b>متحد المحور</b><br>coaxial<br/><i>ID: 402</i>
+COBOL (commun business oriented 
+language)	<b>كوبول (لغة موجهة للتطبيقات التجارية)</b><br>COBOL<br/><i>ID: 403</i>
+codable	<b>قابل للتشفير</b><br>codable<br/><i>ID: 404</i>
+CODASYL formalism	<b>مقررات كوداسيل</b><br>formalisme CODASYL<br/><i>ID: 405</i>
+code	<b>شفرة</b><br>code<br/><i>ID: 406</i>
+code check	<b>ضبط الشفرة</b><br>mise au point du code<br/><i>ID: 407</i>
+code converter	<b>محوّل الشفرة</b><br>convertisseur de code<br/><i>ID: 408</i>
+code elements	<b>عناصر الشفرة</b><br>éléments de codification<br/><i>ID: 409</i>
+code pattern	<b>نمط الشفرة</b><br>configuration décodé<br/><i>ID: 410</i>
+coding	<b>تشفير، برمجة</b><br>codage; programmation<br/><i>ID: 411</i>
+coding sheet	<b>استمارة البرمجة</b><br>feuille de programmation<br/><i>ID: 412</i>
+coefficient	<b>معامل</b><br>coefficient<br/><i>ID: 413</i>
+coherency	<b>إحكام</b><br>cohérence<br/><i>ID: 414</i>
+coherent	<b>مُحكَم</b><br>cohérent<br/><i>ID: 415</i>
+coincidence	<b>تطابق، مطابقة</b><br>coïncidence; correspondance<br/><i>ID: 416</i>
+collate (to)	<b>أَدْمَجَ (بترتيب معين)</b><br>fusionner<br/><i>ID: 417</i>
+collating sequence	<b>تسلسل الدمج</b><br>ordre de classement<br/><i>ID: 418</i>
+collection	<b>مجموعة</b><br>collection<br/><i>ID: 419</i>
+collision	<b>تصادم</b><br>collision<br/><i>ID: 420</i>
+color display	<b>شاشة ملونة، عرض ملون</b><br>écran couleur<br/><i>ID: 421</i>
+column	<b>عمود</b><br>colonne<br/><i>ID: 422</i>
+combined head	<b>رأس مزدوج (للقراءة والكتابة)</b><br>tête combinée<br/><i>ID: 423</i>
+comma	<b>فاصلة</b><br>virgule<br/><i>ID: 424</i>
+command	<b>أمر</b><br>commande<br/><i>ID: 425</i>
+command button	<b>زر الأوامر</b><br>bouton de commande<br/><i>ID: 426</i>
+command interpreter	<b>مفسِّر الأوامر</b><br>interpréteur de commandes<br/><i>ID: 427</i>
+command language	<b>لغة الأوامر</b><br>langage de commandes<br/><i>ID: 428</i>
+comment	<b>تعليق</b><br>commentaire<br/><i>ID: 429</i>
+committee	<b>لجنة</b><br>comité<br/><i>ID: 430</i>
+common	<b>مشترك</b><br>commun<br/><i>ID: 431</i>
+common area	<b>منطقة مشتركة</b><br>zone commune<br/><i>ID: 432</i>
+communication	<b>اتصال</b><br>communication<br/><i>ID: 433</i>
+communication channel	<b>قناة الاتصال</b><br>canal de communication<br/><i>ID: 434</i>
+communication conceptual model	<b>نموذج تصوري للاتصال</b><br>modèle conceptuel de communication<br/><i>ID: 435</i>
+communication port	<b>منفذ الاتصال</b><br>port de communication<br/><i>ID: 436</i>
+communication terminal	<b>طرفية الاتصال</b><br>terminal de communication<br/><i>ID: 437</i>
+compaction	<b>ضم, كبس</b><br>compression<br/><i>ID: 438</i>
+comparator	<b>مقارِن</b><br>comparateur<br/><i>ID: 439</i>
+comparison	<b>مقارنة</b><br>comparaison<br/><i>ID: 440</i>
+compatibility	<b>توافق، مواءمة</b><br>compatibilité<br/><i>ID: 441</i>
+compensating errors	<b>أخطاء تعويضية</b><br>erreurs qui s'annulent<br/><i>ID: 442</i>
+compilation (compiling)	<b>تجميع، تأليف</b><br>compilation<br/><i>ID: 443</i>
+complement	<b>مكمِّل</b><br>complément<br/><i>ID: 444</i>
+complete	<b>تام كامل</b><br>complet-total<br/><i>ID: 445</i>
+complete carry	<b>ترحيل كُلّي</b><br>report total<br/><i>ID: 446</i>
+complex number	<b>عدد مركّب</b><br>nombre complexe<br/><i>ID: 447</i>
+complexity	<b>تعقيد</b><br>complexité<br/><i>ID: 448</i>
+component	<b>مكوّن</b><br>composant<br/><i>ID: 449</i>
+composed index	<b>فهرس مركب</b><br>index composé<br/><i>ID: 450</i>
+composed property	<b>خاصية مركبَّة</b><br>propriété composée<br/><i>ID: 451</i>
+compound	<b>مركّب</b><br>composé<br/><i>ID: 452</i>
+compound instruction	<b>تعليمة مركبة</b><br>instruction composée<br/><i>ID: 453</i>
+comprehensive	<b>شامل</b><br>global<br/><i>ID: 454</i>
+compression	<b>انضغاط، ضغط</b><br>condenser; compression<br/><i>ID: 455</i>
+computable	<b>قابل للحساب, قابل للتحسيب</b><br>calculable<br/><i>ID: 456</i>
+computation center	<b>مركز تحسيب</b><br>centre de calcul<br/><i>ID: 457</i>
+computational ability	<b>مقدرة حسابية</b><br>aptitude de calcul<br/><i>ID: 458</i>
+computational load	<b>حمل حسابي</b><br>charge de calcul<br/><i>ID: 459</i>
+computer	<b>حاسوب</b><br>ordinateur<br/><i>ID: 460</i>
+computer center	<b>مركز حاسوب</b><br>centre de calcul<br/><i>ID: 461</i>
+computer consultant	<b>استشار حاسوب</b><br>conseiller en informatique<br/><i>ID: 462</i>
+computer efficiency	<b>فعالية حاسوب</b><br>rendement de l'ordinateur<br/><i>ID: 463</i>
+computer expert	<b>خبير حاسوب</b><br>expert informaticien<br/><i>ID: 464</i>
+computer network	<b>شبكة حاسوب</b><br>réseau d'ordinateur<br/><i>ID: 465</i>
+computer printer ribbon	<b>شريط طابعة الحاسوب</b><br>ruban d'imprimante<br/><i>ID: 466</i>
+computer science	<b>علم الحاسوب</b><br>informatique<br/><i>ID: 467</i>
+computer site	<b>منطقة الحاسوب</b><br>site informatique<br/><i>ID: 468</i>
+computer system	<b>نظام الحاسوب</b><br>système informatique<br/><i>ID: 469</i>
+computer time	<b>زمن الحاسوب</b><br>temps machine<br/><i>ID: 470</i>
+computer word	<b>كلمة الحاسوب</b><br>mot<br/><i>ID: 471</i>
+computer-aided design (CAD)	<b>تصميم بمساعدة الحاسوب</b><br>conception assistée par ordinateur(CAO)<br/><i>ID: 472</i>
+computer-aided teaching	<b>تعليم بمساعدة الحاسوب</b><br>enseignement assisté par ordinateur(EAO)<br/><i>ID: 473</i>
+computer-assisted	<b>مدعم بالحاسوب</b><br>assisté par ordinateur<br/><i>ID: 474</i>
+computerizable	<b>قابل للحوسبة</b><br>informatisable; mécanisable<br/><i>ID: 475</i>
+computerization	<b>حوسبة</b><br>informatisation; mécanisation<br/><i>ID: 476</i>
+computerized accounting	<b>محاسبة آلية</b><br>comptabilité informatisée<br/><i>ID: 477</i>
+concatenation	<b>سَلْسَلَة</b><br>concaténation<br/><i>ID: 478</i>
+concept	<b>مفهوم, تصور</b><br>concept<br/><i>ID: 479</i>
+conceptual	<b>تصوري، مفهومي</b><br>conceptuel<br/><i>ID: 480</i>
+concordance	<b>تطابق</b><br>concordance<br/><i>ID: 481</i>
+concurrency	<b>تلاق (زماني أو مكاني)</b><br>simultanéité<br/><i>ID: 482</i>
+condensed	<b>مصغّر</b><br>réduit<br/><i>ID: 483</i>
+condensed keyboard	<b>لوحة مفاتيح مصغرة</b><br>clavier réduit<br/><i>ID: 484</i>
+conditional branch	<b>تفرع مشروط</b><br>branchement conditionnel<br/><i>ID: 485</i>
+conditional jump	<b>انتقال مشروط</b><br>saut conditionnel<br/><i>ID: 486</i>
+conditional stop	<b>توقف مشروط</b><br>arrêt conditionnel<br/><i>ID: 487</i>
+conditional transfer	<b>انتقال مشروط</b><br>transfert conditionnel<br/><i>ID: 488</i>
+conductor	<b>موصِّل</b><br>conducteur<br/><i>ID: 489</i>
+confidence check	<b>فحص الثقة</b><br>test de confidentialité<br/><i>ID: 490</i>
+confidentiality	<b>سرّية</b><br>confidentialité<br/><i>ID: 491</i>
+configuration	<b>تشكيل</b><br>configuration<br/><i>ID: 492</i>
+conflict	<b>تضارب</b><br>conflit<br/><i>ID: 493</i>
+conjunction	<b>تقاطع، اقتران</b><br>conjonction<br/><i>ID: 494</i>
+connected graph	<b>رسم بياني متصل</b><br>graphe connecte<br/><i>ID: 495</i>
+connection	<b>وصل، وصلة</b><br>connexion<br/><i>ID: 496</i>
+connector	<b>رابط، واصل</b><br>connecteur<br/><i>ID: 497</i>
+consecutive	<b>متتابع، متتال، متعاقب</b><br>consécutif (séquentiel)<br/><i>ID: 498</i>
+consequence	<b>نتيجة، محصلة</b><br>conséquence<br/><i>ID: 499</i>
+consistency	<b>اتساق</b><br>consistance<br/><i>ID: 500</i>
+console	<b>طرفية التحكم</b><br>pupitre de commande<br/><i>ID: 501</i>
+constant	<b>ثابت</b><br>constant<br/><i>ID: 502</i>
+constitution	<b>تكوين</b><br>constitution<br/><i>ID: 503</i>
+constrained	<b>مقيَّد</b><br>conditionné<br/><i>ID: 504</i>
+constraint	<b>قيد</b><br>contrainte<br/><i>ID: 505</i>
+consultant	<b>مستشار</b><br>expert-conseil<br/><i>ID: 506</i>
+consultation	<b>استشارة</b><br>consultation<br/><i>ID: 507</i>
+contact	<b>تماسك، تلامس</b><br>contact<br/><i>ID: 508</i>
+container	<b>علبة، وعاء</b><br>boîte<br/><i>ID: 509</i>
+content	<b>محتوى</b><br>contenu<br/><i>ID: 510</i>
+content-addressed storage	<b>تخزين معنون بالمحتوى</b><br>mémoire associative<br/><i>ID: 511</i>
+contention	<b>منافسة</b><br>concurrence<br/><i>ID: 512</i>
+context	<b>سياق، قرينة</b><br>contexte<br/><i>ID: 513</i>
+context free	<b>لا سياقي</b><br>non contextuel<br/><i>ID: 514</i>
+contiguous	<b>متجاور</b><br>contiguë<br/><i>ID: 515</i>
+continuation card	<b>بطاقة الاستمرار</b><br>carte suite<br/><i>ID: 516</i>
+continuous form	<b>استمارة متصلة</b><br>papier continu<br/><i>ID: 517</i>
+contradiction	<b>تناقض</b><br>contradiction<br/><i>ID: 518</i>
+contrast	<b>تباين</b><br>contraste<br/><i>ID: 519</i>
+control	<b>تحكُم، ضبط</b><br>commande<br/><i>ID: 520</i>
+control panel	<b>لوحة التحكم</b><br>panneau de commande<br/><i>ID: 521</i>
+control program	<b>برنامج التحكم</b><br>programme de commande<br/><i>ID: 522</i>
+control signals	<b>إشارات المراقبة</b><br>signaux de contrôle<br/><i>ID: 523</i>
+control slip	<b>بطاقة المراقبة</b><br>fiche de contrôle<br/><i>ID: 524</i>
+control statement	<b>عبارة المراقبة</b><br>instruction de contrôle<br/><i>ID: 525</i>
+control unit	<b>وحدة التحكم</b><br>unité de commande<br/><i>ID: 526</i>
+control unit peripheral	<b>وحدة تحكم في الطرفيات</b><br>unité d'échange<br/><i>ID: 527</i>
+control word	<b>كلمة التحكم</b><br>mot de contrôle<br/><i>ID: 528</i>
+controller	<b>مراقِب</b><br>contrôleur<br/><i>ID: 529</i>
+conventional memory	<b>ذاكرة تقليدية</b><br>mémoire conventionnelle<br/><i>ID: 530</i>
+conversation	<b>حوار، محادثة</b><br>conversation; dialogue<br/><i>ID: 531</i>
+conversational language	<b>لغة تحاورية</b><br>langage conversationnel<br/><i>ID: 532</i>
+conversational mode	<b>نمط المحاورة، منوال حواري</b><br>mode conversationnel<br/><i>ID: 533</i>
+conversational terminal	<b>طرفية الحوار</b><br>terminal conversationnel<br/><i>ID: 534</i>
+conversion	<b>تحويل</b><br>conversion<br/><i>ID: 535</i>
+conversion table	<b>جدول التحويل</b><br>table de conversion<br/><i>ID: 536</i>
+converter	<b>محوّل (ـة)</b><br>convertisseur<br/><i>ID: 537</i>
+coordinate	<b>إحداثية</b><br>coordonné<br/><i>ID: 538</i>
+core memory	<b>ذاكرة الحلقات الممغنطة</b><br>mémoire à tore<br/><i>ID: 539</i>
+core resident program	<b>برنامج مقيم (بالذاكرة)</b><br>programme résident<br/><i>ID: 540</i>
+correction	<b>تصحيح</b><br>correction<br/><i>ID: 541</i>
+corrective action	<b>فعل تصويبي</b><br>modalité de reprise<br/><i>ID: 542</i>
+correlation	<b>ارتباط</b><br>corrélation<br/><i>ID: 543</i>
+correspondence	<b>تناظر</b><br>correspondance<br/><i>ID: 544</i>
+corrupt file	<b>ملف معطوب</b><br>fichier altéré<br/><i>ID: 545</i>
+corruption	<b>عطب، تلف</b><br>corruption<br/><i>ID: 546</i>
+cost	<b>تكلفة</b><br>coût<br/><i>ID: 547</i>
+count	<b>عَدّ</b><br>comptage<br/><i>ID: 548</i>
+count down	<b>عد تنازلي</b><br>compteà rebours<br/><i>ID: 549</i>
+counter	<b>عدّاد</b><br>compteur<br/><i>ID: 550</i>
+coupler	<b>قارن</b><br>coupleur<br/><i>ID: 551</i>
+covering	<b>غطاء</b><br>couverture<br/><i>ID: 552</i>
+covering constraint	<b>قيد التغطية</b><br>contrainte de couverture<br/><i>ID: 553</i>
+CPM (card per minute)	<b>بطاقة في الدقيقة</b><br>carte par minute<br/><i>ID: 554</i>
+CPM (critical path method)	<b>طريقة المسار الحرج، منهج الطريق الحرج</b><br>méthode du chemin critique<br/><i>ID: 555</i>
+CPS (character per second)	<b>رمز في الدقيقة</b><br>caractère par seconde<br/><i>ID: 556</i>
+CPU (central processing unit)	<b>وحدة المعالجة المركزية</b><br>unité centrale de traitement<br/><i>ID: 557</i>
+CPU time	<b>مدة استخدام المعالج المركزي</b><br>temps processeur<br/><i>ID: 558</i>
+crash	<b>عطب، انهيار</b><br>incident<br/><i>ID: 559</i>
+credibility	<b>مصداقية</b><br>crédibilité<br/><i>ID: 560</i>
+credibility check	<b>فحص المصداقية</b><br>contrôle de crédibilité<br/><i>ID: 561</i>
+crippled mode	<b>نمط معتل</b><br>mode dégradé<br/><i>ID: 562</i>
+criterion	<b>معيار</b><br>critère<br/><i>ID: 563</i>
+critical level	<b>مستوى حرج</b><br>seuil critique<br/><i>ID: 564</i>
+cross reference	<b>إسناد ترافقي</b><br>liste de correspondance<br/><i>ID: 565</i>
+crossing time	<b>زمن العبور</b><br>temps de traversé<br/><i>ID: 566</i>
+cryptanalysis	<b>تحليل الشفرة</b><br>cryptananlyse<br/><i>ID: 567</i>
+cryptography	<b>كتابة الشفرة</b><br>cryptographie<br/><i>ID: 568</i>
+cryptology	<b>علم الشفرة</b><br>cryptologie<br/><i>ID: 569</i>
+current (current line)	<b>حالي (ال...)، جاري(ال...) (السطر الجاري)</b><br>courant (ligne courante)<br/><i>ID: 570</i>
+cursor	<b>شارة، مشيرة</b><br>curseur<br/><i>ID: 571</i>
+curve	<b>منحنى</b><br>courbe<br/><i>ID: 572</i>
+curve fitting	<b>توفيق المنحنيات</b><br>ajustement de courbe<br/><i>ID: 573</i>
+curve plotter	<b>راسمة المنحنيات</b><br>traceur de courbes<br/><i>ID: 574</i>
+custom-built	<b>مصنوع حسب الطلب</b><br>personnalisé; fait sur mesure<br/><i>ID: 575</i>
+customer	<b>زبون</b><br>client<br/><i>ID: 576</i>
+customized keyboard	<b>مزر مخصص (لوحة مفاتيح مخصصة)</b><br>davier personnalisé<br/><i>ID: 577</i>
+cut-off	<b>قطع</b><br>troncature<br/><i>ID: 578</i>
+cybernetics	<b>علم التحكم و الاتصال</b><br>cybernétique<br/><i>ID: 579</i>
+cycle	<b>دورة</b><br>cycle<br/><i>ID: 580</i>
+cycle counter	<b>عداد الدورات</b><br>compteur de cycle<br/><i>ID: 581</i>
+cyclic binary code	<b>فقرة (ال...) ثنائية الدورية</b><br>code Gray<br/><i>ID: 582</i>
+cyclic round robin	<b>انتقال دوري</b><br>tourniquet à cycle fixe<br/><i>ID: 583</i>
+cyclic shift	<b>إزاحة تدويرية</b><br>décalage circulaire<br/><i>ID: 584</i>
+cycling	<b>تدوير</b><br>itération<br/><i>ID: 585</i>
+cylinder (barrel)	<b>اسطوانه (برميل)</b><br>cylindre<br/><i>ID: 586</i>
+DAG (directed acyclic graph)	<b>رسم بياني موجه لا دَوْرِي</b><br>GOA(graphe orienté acyclique)<br/><i>ID: 587</i>
+daisy wheel printer	<b>طابعة بعجلة رموز</b><br>imprimante à marguerite<br/><i>ID: 588</i>
+damping	<b>إخماد</b><br>amortissement<br/><i>ID: 589</i>
+data	<b>بيانات</b><br>données<br/><i>ID: 590</i>
+data (erasable-)	<b>بيانات قابلة للمحو</b><br>données effaçables<br/><i>ID: 591</i>
+data (master-)	<b>بيانات رئيسية</b><br>données maitresses<br/><i>ID: 592</i>
+data acquisition (D.A)	<b>تحصيل البيانات</b><br>saisie des données<br/><i>ID: 593</i>
+data approach	<b>مدخل بيانات</b><br>approche par les données<br/><i>ID: 594</i>
+data bank	<b>بنك البيانات</b><br>banque de données<br/><i>ID: 595</i>
+data base	<b>قاعدة البيانات</b><br>base de données<br/><i>ID: 596</i>
+data base administrator	<b>مدير قاعدة البيانات</b><br>administrateur de base de données<br/><i>ID: 597</i>
+data base management	<b>إدارة قاعدة البيانات</b><br>gestion de base de données<br/><i>ID: 598</i>
+data capture	<b>تجميع البيانات</b><br>collecte de données<br/><i>ID: 599</i>
+data cell	<b>خلية البيانات</b><br>cellule de données<br/><i>ID: 600</i>
+data center (D.C)	<b>مركز البيانات</b><br>centre de calcul<br/><i>ID: 601</i>
+data collection	<b>جمع البيانات</b><br>recensement des données<br/><i>ID: 602</i>
+data collector	<b>مُجمع البيانات</b><br>collecteur de données<br/><i>ID: 603</i>
+data communication (DATACOM)	<b>توصيل البيانات</b><br>transmission des données<br/><i>ID: 604</i>
+data compression	<b>ضغط البيانات</b><br>compression des données<br/><i>ID: 505</i>
+data conceptual model	<b>نموذج تصوري للبيانات</b><br>modèle conceptuel des données<br/><i>ID: 606</i>
+data control	<b>ضبط البيانات</b><br>contrôle des données<br/><i>ID: 607</i>
+data conversion	<b>تحويل البيانات</b><br>conversion des données<br/><i>ID: 608</i>
+data convertor	<b>محوَّل البيانات</b><br>convertisseur de données<br/><i>ID: 609</i>
+data density	<b>كثافة البيانات</b><br>densité d'enregistrement<br/><i>ID: 610</i>
+data dictionary	<b>قاموس البيانات</b><br>dictionnaire de données<br/><i>ID: 611</i>
+data division	<b>قسم البيانات</b><br>division des données<br/><i>ID: 612</i>
+data element	<b>عنصر البيانات</b><br>élément de données<br/><i>ID: 613</i>
+data encryption	<b>تشفير البيانات</b><br>chiffrement des données<br/><i>ID: 614</i>
+data entry	<b>إدخال البيانات</b><br>introduction de données<br/><i>ID: 615</i>
+data error	<b>خطأ معطياتي</b><br>erreur de données<br/><i>ID: 616</i>
+data evaluation	<b>تقويم البيانات</b><br>évaluation des données<br/><i>ID: 617</i>
+data exchange	<b>تبادل البيانات</b><br>échange de données<br/><i>ID: 618</i>
+data fields	<b>حقول البيانات</b><br>champs des données<br/><i>ID: 619</i>
+data file	<b>ملف البيانات</b><br>fichier de données<br/><i>ID: 620</i>
+data flow	<b>انسياب البيانات</b><br>flux de données<br/><i>ID: 621</i>
+data flowchart	<b>مخطط انسيابي للبيانات</b><br>organigramme des données<br/><i>ID: 622</i>
+data handling	<b>تناول البيانات</b><br>traitement des données<br/><i>ID: 623</i>
+data hierarchy	<b>هرميّة البيانات</b><br>hiérarchie des données<br/><i>ID: 624</i>
+data input	<b>إدخال البينات</b><br>entrée des données<br/><i>ID: 625</i>
+data item	<b>بند البيانات</b><br>article de données<br/><i>ID: 626</i>
+data layout	<b>نسق البيانات</b><br>disposition des données<br/><i>ID: 627</i>
+data link	<b>وصلة البيانات</b><br>lien entre données<br/><i>ID: 628</i>
+data link layer	<b>طبقة ربط البيانات</b><br>couche liaison<br/><i>ID: 629</i>
+data logging	<b>تسجيل البيانات</b><br>enregistrement chronologique des données<br/><i>ID: 630</i>
+data logical model	<b>نموذج منطقي للبيانات</b><br>modèle logique des données<br/><i>ID: 631</i>
+data medium	<b>وسط البيانات (حامل بيانات)</b><br>support de données<br/><i>ID: 632</i>
+data model	<b>نموذج للبيانات</b><br>modèle de données<br/><i>ID: 633</i>
+data origination	<b>منشأ البيانات</b><br>création des données<br/><i>ID: 634</i>
+data path	<b>مسار البيانات</b><br>chemin de données<br/><i>ID: 635</i>
+data physical model	<b>نموذج مادي للبيانات</b><br>modèle physique des données<br/><i>ID: 636</i>
+data plotter	<b>راسمة البيانات</b><br>traceur de données<br/><i>ID: 637</i>
+data preparation	<b>تحضير البيانات</b><br>préparation des données<br/><i>ID: 638</i>
+data processing	<b>معالجة البيانات</b><br>traitement des données<br/><i>ID: 639</i>
+data processing technology	<b>تقنية معالجة البيانات</b><br>technologie informatique<br/><i>ID: 640</i>
+data protection	<b>حماية البيانات</b><br>protection des données<br/><i>ID: 641</i>
+data protection printing	<b>حماية طباعة البيانات</b><br>protection de l'impression des données<br/><i>ID: 642</i>
+data purification	<b>تنقية البيانات</b><br>assainissement des données<br/><i>ID: 643</i>
+data receiver	<b>مستقبل البيانات</b><br>récepteur des données<br/><i>ID: 644</i>
+data record	<b>سجل البيانات</b><br>enregistrement de données<br/><i>ID: 645</i>
+data recorder	<b>مسجّل البيانات</b><br>enregistreur de données<br/><i>ID: 646</i>
+data recording	<b>تسجيل البيانات</b><br>enregistrement de données<br/><i>ID: 647</i>
+data reduction	<b>اختزال البيانات</b><br>dépouillement des données<br/><i>ID: 648</i>
+data reduction center	<b>مركز اختزال البيانات</b><br>centre de dépouillement des données<br/><i>ID: 649</i>
+data retrieval	<b>استرجاع البيانات</b><br>recherche des données<br/><i>ID: 650</i>
+data source	<b>مصدر البيانات</b><br>source des données<br/><i>ID: 651</i>
+data store	<b>مخزن البيانات</b><br>lieu de rangement des données<br/><i>ID: 652</i>
+data structure	<b>بنية البيانات</b><br>structure des données<br/><i>ID: 653</i>
+data track	<b>مسار البيانات</b><br>piste de données<br/><i>ID: 654</i>
+data transfer	<b>انتقال البيانات</b><br>transfert des données<br/><i>ID: 655</i>
+database management system (DBMS)	<b>نظام إدارة قاعدة البيانات</b><br>système de gestion de base de données (SGBD)<br/><i>ID: 656</i>
+datamation	<b>معالجة آلية للبيانات</b><br>traitement automatique des données<br/><i>ID: 657</i>
+dating routine	<b>رتيبة مؤرخة</b><br>sous-programme dateur<br/><i>ID: 658</i>
+DDA (digital differential analyser)	<b>محلل تفاضلي رقمي</b><br>analyseur numérique différentiel<br/><i>ID: 659</i>
+dead halt	<b>توقف نهائي</b><br>arrêt immédiat<br/><i>ID: 660</i>
+dead time	<b>زمن ضائع، زمن هدر</b><br>temps mort<br/><i>ID: 661</i>
+deadlock	<b>توقف تام</b><br>blocage mutuel<br/><i>ID: 662</i>
+deadly embrace	<b>توقف كلي</b><br>éteinte mortelle<br/><i>ID: 663</i>
+deallocation	<b>إبطال التخصيص، فك التخصيص</b><br>libération; désaffectation<br/><i>ID: 664</i>
+deblocking	<b>تفكيك التجميعات</b><br>dégroupage<br/><i>ID: 665</i>
+debugging	<b>تصحيح الأخطاء</b><br>détection des erreurs<br/><i>ID: 666</i>
+decade counter	<b>عدّاد عشري</b><br>compteur à décades<br/><i>ID: 667</i>
+decay time	<b>زمن الاضمحلال، زمن التضاؤل</b><br>temps d'extinction<br/><i>ID: 668</i>
+deceleration time	<b>زمن التباطؤ</b><br>temps de décélération<br/><i>ID: 569</i>
+decentralized	<b>لامركزي</b><br>décentralisé<br/><i>ID: 670</i>
+decentralized data processing	<b>معالجة لامركزية للبيانات</b><br>traitement décentralisé des données<br/><i>ID: 671</i>
+decimal notation	<b>تدوين عشري</b><br>notation décimale<br/><i>ID: 672</i>
+decimal numbering system	<b>نظام الترقيم العشري</b><br>système de numération décimale<br/><i>ID: 673</i>
+decimal point	<b>فاصلة عشرية</b><br>virgule décimale<br/><i>ID: 674</i>
+decimal representation	<b>تمثيل عشري</b><br>représentation décimale<br/><i>ID: 675</i>
+decimalization	<b>تمثيل عشري</b><br>décimalisation<br/><i>ID: 676</i>
+decipher (to)	<b>فكَ الشفرة</b><br>déchiffrer décoder<br/><i>ID: 677</i>
+decipherer	<b>مفكّك الشفرة</b><br>décodeur<br/><i>ID: 578</i>
+decision	<b>قرار</b><br>décision<br/><i>ID: 679</i>
+decision box	<b>رمز القرار</b><br>symbole de décision<br/><i>ID: 580</i>
+decision making	<b>صنع القرار</b><br>prise de décision<br/><i>ID: 581</i>
+decision processor	<b>معالج القرارات</b><br>processeur des décisions<br/><i>ID: 682</i>
+decision system	<b>نظام القرارات</b><br>système de décisions<br/><i>ID: 683</i>
+decision table	<b>جدول القرارات</b><br>table de décisions<br/><i>ID: 684</i>
+decision tree	<b>شجرة القرارات</b><br>arbre de décisions<br/><i>ID: 685</i>
+deck	<b>رصّة</b><br>paquet<br/><i>ID: 686</i>
+declaration	<b>إعلان</b><br>déclaration<br/><i>ID: 687</i>
+declarative instruction	<b>تعليمة إعلانية</b><br>instruction déclarative<br/><i>ID: 688</i>
+decode	<b>فكّ الشفرة</b><br>décodage<br/><i>ID: 689</i>
+decollating	<b>تفريق، فَصْل</b><br>déliassage<br/><i>ID: 690</i>
+decollator	<b>مفرّقة</b><br>déliasseuse<br/><i>ID: 691</i>
+decomposition	<b>تفكيك</b><br>décomposition<br/><i>ID: 692</i>
+decreasing order	<b>ترتيب تنازلي</b><br>ordre décroissant<br/><i>ID: 593</i>
+decrement	<b>نقصان</b><br>décrément<br/><i>ID: 694</i>
+decrementation	<b>تناقص</b><br>décrémentation<br/><i>ID: 695</i>
+decryption	<b>فك التشفير</b><br>décryptage; décodage<br/><i>ID: 696</i>
+dedicated computer	<b>حاسوب مخصص</b><br>ordinateur dédié spécialisé<br/><i>ID: 697</i>
+deductive	<b>استنباطي، استنتاجي</b><br>déductif<br/><i>ID: 698</i>
+deductive method	<b>طريقة استنتاجية</b><br>méthode déductive<br/><i>ID: 699</i>
+default	<b>ضمني</b><br>défaut<br/><i>ID: 700</i>
+default assignment	<b>تخصيص ضمني</b><br>assignation par défaut<br/><i>ID: 701</i>
+default option	<b>خيار ضمني، بديل افتراضي</b><br>option par défaut<br/><i>ID: 702</i>
+defect	<b>خلل</b><br>défaut; défectuosité<br/><i>ID: 703</i>
+deferred	<b>مؤجِّل</b><br>différé<br/><i>ID: 704</i>
+deferred mode	<b>نمط مؤجّل</b><br>mode différé<br/><i>ID: 705</i>
+definition	<b>تعريف</b><br>définition<br/><i>ID: 706</i>
+degree	<b>درجة</b><br>degré<br/><i>ID: 707</i>
+delay	<b>تأخير</b><br>délai<br/><i>ID: 708</i>
+deletion	<b>حَذْف</b><br>suppression<br/><i>ID: 709</i>
+delimitation	<b>تحديد</b><br>délimitation<br/><i>ID: 710</i>
+delimiter	<b>فاصل، محدِّد</b><br>délimiteur<br/><i>ID: 711</i>
+delivery hopper	<b>قمع التزويد</b><br>magasin d'alimentation<br/><i>ID: 712</i>
+demagnetization	<b>إزالة المغنطة</b><br>démagnétisation<br/><i>ID: 713</i>
+demand paging	<b>استدعاء الصفحات عند الطلب</b><br>pagination à la demande<br/><i>ID: 714</i>
+demodulation	<b>إزالة التضمين، فك التضمين</b><br>démodulation<br/><i>ID: 715</i>
+demodulator	<b>مزيل التضمين، كاشف التضمين</b><br>démodulateur<br/><i>ID: 716</i>
+demonstration	<b>عرض توضيحي</b><br>démonstration<br/><i>ID: 717</i>
+denary	<b>عشري</b><br>décimal<br/><i>ID: 718</i>
+density	<b>كثافة</b><br>densité<br/><i>ID: 719</i>
+dependability	<b>تباعية، اعتمادية</b><br>dépendance<br/><i>ID: 720</i>
+dependent	<b>تابع</b><br>dépendant<br/><i>ID: 721</i>
+depress (to)	<b>ضَغَطَ إلى أسفل</b><br>abaisser<br/><i>ID: 722</i>
+depth	<b>عُمق</b><br>profondeur<br/><i>ID: 723</i>
+depth-first spanning tree (DFST)	<b>شجرة التغطية في العمق</b><br>arbre de couverture en profondeur<br/><i>ID: 724</i>
+dequeue (to)	<b>أخرج من الاصطفاف (صف الانتظار)</b><br>retirer d'une file d'attente<br/><i>ID: 725</i>
+derivation tree	<b>شجرة الاشتقاق</b><br>arbre de dérivation<br/><i>ID: 726</i>
+descending order	<b>ترتيب تنازلي</b><br>ordre descendant<br/><i>ID: 727</i>
+description	<b>وَصفّ</b><br>description<br/><i>ID: 728</i>
+descriptive abstract	<b>خلاصة وصفية</b><br>résumé descriptif<br/><i>ID: 729</i>
+descriptor	<b>واصف</b><br>descripteur<br/><i>ID: 730</i>
+desequencing	<b>لاتتابع</b><br>déséquencement<br/><i>ID: 731</i>
+design	<b>تصميم</b><br>conception dessin<br/><i>ID: 732</i>
+designation	<b>تمييز، تخصيص</b><br>désignation<br/><i>ID: 733</i>
+desk	<b>مكتب</b><br>bureau<br/><i>ID: 734</i>
+deskewing	<b>تصحيح الحيود</b><br>correction de désalignement<br/><i>ID: 735</i>
+destination field	<b>حقل مستقبل</b><br>champ destination<br/><i>ID: 736</i>
+destination register	<b>سجل الاستقبال</b><br>registre destination<br/><i>ID: 737</i>
+destructive reading	<b>قراءة ماحية</b><br>lecture destructive<br/><i>ID: 738</i>
+detachable	<b>قابل للفصل</b><br>amovible détachable<br/><i>ID: 739</i>
+detached keyboard	<b>منفصلة</b><br>davier séparé<br/><i>ID: 740</i>
+detail chart	<b>مخطط مفصَّل</b><br>diagramme détaillé<br/><i>ID: 741</i>
+detail index	<b>فهرس مفصَّل</b><br>index détaillé<br/><i>ID: 742</i>
+detail roll	<b>شريط التفاصيل</b><br>bande de contrôle<br/><i>ID: 743</i>
+detailed study	<b>دراسة مفصَّلة</b><br>étude détaillée<br/><i>ID: 744</i>
+detector	<b>كشَاف</b><br>détecteur<br/><i>ID: 745</i>
+deterministic	<b>محدِّد</b><br>déterministe<br/><i>ID: 746</i>
+development	<b>تطوير</b><br>développement<br/><i>ID: 747</i>
+development cycle	<b>دورة تطوير</b><br>cyde de développement<br/><i>ID: 748</i>
+deviation	<b>انحراف، حيدان</b><br>déviation écart<br/><i>ID: 749</i>
+device	<b>جهاز</b><br>dispositif<br/><i>ID: 750</i>
+device driver	<b>سواق الجهاز</b><br>conducteur d'interface<br/><i>ID: 751</i>
+device manager	<b>مدير الجهاز</b><br>gestionnaire de périphériques<br/><i>ID: 752</i>
+device register	<b>مسجَّل الجهاز</b><br>registre d'interface<br/><i>ID: 753</i>
+diagnosis	<b>تشخيص</b><br>diagnostique<br/><i>ID: 754</i>
+diagnostic	<b>تشخيصي</b><br>diagnostique<br/><i>ID: 755</i>
+diagnostic message	<b>رسالة تشخيصية</b><br>message de diagnostique<br/><i>ID: 756</i>
+diagnostic program	<b>برنامج تشخيصي</b><br>programme de diagnostique<br/><i>ID: 757</i>
+diagram	<b>مخطط</b><br>diagramme<br/><i>ID: 758</i>
+dial	<b>قُرص مدرّج</b><br>cadran<br/><i>ID: 759</i>
+dialog (ue)	<b>حِوار</b><br>dialogue<br/><i>ID: 760</i>
+dialogue box	<b>إطار الحوار</b><br>boîte de dialogue<br/><i>ID: 761</i>
+dichotomizing search	<b>بحث تقسيم ثنائي</b><br>recherche dichotomique<br/><i>ID: 762</i>
+dictating machine	<b>آلة إملائية</b><br>machineà dicter<br/><i>ID: 763</i>
+dictionary	<b>قاموس</b><br>dictionnaire<br/><i>ID: 764</i>
+die	<b>قالب</b><br>moule<br/><i>ID: 765</i>
+differential	<b>تفاضلي</b><br>différentiel<br/><i>ID: 766</i>
+digit	<b>رقم</b><br>numéro; digit<br/><i>ID: 767</i>
+digital	<b>رقمي</b><br>digital<br/><i>ID: 768</i>
+digital data	<b>معطيات رقمية</b><br>données numériques<br/><i>ID: 769</i>
+digital display	<b>عرض رقمي</b><br>affichage numérique<br/><i>ID: 770</i>
+digital incremental plotter	<b>راسمة رقمية تزايدية</b><br>traceur numérique à incrément<br/><i>ID: 771</i>
+digital input	<b>إدخال رقمي</b><br>entrée digitale<br/><i>ID: 772</i>
+digital integrater	<b>مكامل رقمي</b><br>intégrateur numérique<br/><i>ID: 773</i>
+digital representation	<b>تمثيل رقمي</b><br>représentation numérique<br/><i>ID: 774</i>
+digitization	<b>تحويل إلى رقمي</b><br>numération<br/><i>ID: 775</i>
+digitizer	<b>مِرْقَام (محولة من تماثلي إلى رقمي)</b><br>digitaliseur<br/><i>ID: 776</i>
+dimension	<b>بُعْد</b><br>dimension<br/><i>ID: 777</i>
+diode	<b>صمام ثنائي</b><br>diode<br/><i>ID: 778</i>
+direct	<b>مباشر</b><br>direct<br/><i>ID: 779</i>
+direct access	<b>توصل مباشر</b><br>accès direct<br/><i>ID: 780</i>
+direct access memory	<b>ذاكرة التوصل المباشر</b><br>accès direct en mémoire<br/><i>ID: 781</i>
+direct address mode	<b>نمط العنونة المباشرة</b><br>mode d'adressage direct<br/><i>ID: 782</i>
+direct command	<b>أمر مباشر</b><br>commande direct<br/><i>ID: 783</i>
+direct display	<b>عرض مباشر</b><br>affichage immédiat<br/><i>ID: 784</i>
+direct I/0	<b>إدخال وإخراج مباشر</b><br>E/S directe<br/><i>ID: 785</i>
+direct organization	<b>تنظيم مباشر</b><br>organisation directe<br/><i>ID: 786</i>
+direction	<b>اتجاه</b><br>sens<br/><i>ID: 787</i>
+direction of sort	<b>اتجاه الفرز</b><br>sens du tri<br/><i>ID: 788</i>
+directive	<b>مُوَجِّهة</b><br>directive<br/><i>ID: 789</i>
+directory	<b>دليل</b><br>répertoire<br/><i>ID: 790</i>
+disambiguating rule	<b>قاعدة رفع  الالتباس</b><br>règle pour lever les ambiguités<br/><i>ID: 791</i>
+disassembler	<b>مفكّك</b><br>désassembleur<br/><i>ID: 792</i>
+disassembly	<b>تفكيك</b><br>désassemblage<br/><i>ID: 793</i>
+disc	<b>قرص</b><br>disque<br/><i>ID: 794</i>
+disc cartridge	<b>كنانة الأقراص</b><br>chargeur<br/><i>ID: 795</i>
+disc pack	<b>رصّة أقراص</b><br>pile de disque solidaire<br/><i>ID: 796</i>
+disc resident	<b>مقيم بالقرص</b><br>résident sur disque<br/><i>ID: 797</i>
+disconnection	<b>فَصْل</b><br>déconnexion<br/><i>ID: 798</i>
+discontinuous	<b>متقطّع</b><br>discontinu<br/><i>ID: 799</i>
+discrete data	<b>بيانات متقطّعة، بيانات منفصلة</b><br>données discrètes<br/><i>ID: 800</i>
+discrete representation	<b>تمثيل متقطع</b><br>représentation discrète<br/><i>ID: 801</i>
+disjunction	<b>عملية إمّا (الخيار المقصور )</b><br>disjonction<br/><i>ID: 802</i>
+disk file	<b>ملف قرصي</b><br>fichier disque<br/><i>ID: 803</i>
+disk formatting	<b>هيئة القرص</b><br>formatage d'un disque<br/><i>ID: 804</i>
+disk memory	<b>ذاكرة قرصية</b><br>mémoire à disque<br/><i>ID: 805</i>
+disk server	<b>خادم أقراص</b><br>serveur de disques<br/><i>ID: 806</i>
+disk stack	<b>رصّة أقراص</b><br>pile de disques<br/><i>ID: 807</i>
+diskette	<b>قرص مَرِنّ</b><br>disquette<br/><i>ID: 808</i>
+dispatcher	<b>موزع</b><br>distributeur; répartiteur<br/><i>ID: 809</i>
+dispatching	<b>توزيع</b><br>distribution; répartition<br/><i>ID: 810</i>
+dispersion	<b>تشتت، تشتيت</b><br>ventillage<br/><i>ID: 811</i>
+display	<b>عرض</b><br>affichage<br/><i>ID: 812</i>
+display board	<b>لوحة العرض</b><br>tableau d'affichage<br/><i>ID: 813</i>
+display controller	<b>جهاز ضبط العرض</b><br>contrôleur d'affichage<br/><i>ID: 814</i>
+display screen	<b>شاشة العرض</b><br>écran d'affichage<br/><i>ID: 815</i>
+display window	<b>نافذة العرض</b><br>fenêtre d'affichage<br/><i>ID: 816</i>
+distortion	<b>تشوّة</b><br>distorsion<br/><i>ID: 817</i>
+distributed	<b>مُوَزِّع</b><br>distribué<br/><i>ID: 818</i>
+distributed data base	<b>قاعدة معطيات موزّعة</b><br>base de données réparties<br/><i>ID: 819</i>
+distributed data processing	<b>معالجة البيانات الموزعة</b><br>traitement réparti des données<br/><i>ID: 820</i>
+distributed queue	<b>صف موزّع</b><br>file distribuée<br/><i>ID: 821</i>
+distribution	<b>توزيع</b><br>distribution<br/><i>ID: 822</i>
+disturbance	<b>تشويش</b><br>perturbation<br/><i>ID: 823</i>
+diversity	<b>تنوّع</b><br>diversité<br/><i>ID: 824</i>
+division	<b>قسمة</b><br>division<br/><i>ID: 825</i>
+divisor	<b>قاسم</b><br>diviseur<br/><i>ID: 826</i>
+DMA (direct memory access )	<b>توصل مباشر للذاكرة</b><br>accès direct à la mémoire<br/><i>ID: 827</i>
+document	<b>وثيقة</b><br>document<br/><i>ID: 828</i>
+document shredder	<b>متلفة الوثائق</b><br>destructeur de document<br/><i>ID: 829</i>
+document viewer	<b>مرئية وثائق</b><br>visionneuse<br/><i>ID: 830</i>
+documentation	<b>توثيق</b><br>documentation<br/><i>ID: 831</i>
+domain	<b>مجال</b><br>domaine<br/><i>ID: 832</i>
+dominant	<b>سائد</b><br>dominant<br/><i>ID: 833</i>
+dormant state	<b>حالة السبات</b><br>état d'inactivité<br/><i>ID: 834</i>
+DOS (disk operating system)	<b>نظام التشغيل بالأقراص</b><br>système d'exploitation<br/><i>ID: 835</i>
+dot	<b>نقطة</b><br>point<br/><i>ID: 836</i>
+dot matrix	<b>مصفوفة النقط</b><br>matrice de points<br/><i>ID: 837</i>
+double precision	<b>دقة مضاعفة</b><br>double précision<br/><i>ID: 838</i>
+double strike	<b>ضرب مزدوج</b><br>double frappe<br/><i>ID: 839</i>
+double-precision	<b>مضاعف الدَّقة</b><br>double précision<br/><i>ID: 840</i>
+down loadable character font	<b>طاقم حروف طباعة قابل للتحميل</b><br>police de caractères téléchargeable<br/><i>ID: 841</i>
+down time	<b>زمن التعطّل</b><br>temps de panne<br/><i>ID: 842</i>
+draft	<b>مُسَوّدة</b><br>brouillon<br/><i>ID: 843</i>
+drawing	<b>رسم</b><br>dessin; traçage<br/><i>ID: 844</i>
+drive belt	<b>حزام التطعيم</b><br>courroie d'entraînement<br/><i>ID: 845</i>
+drive capstan	<b>رحوية التحريك</b><br>cabestan d'entrainement<br/><i>ID: 846</i>
+drive pulse	<b>نبضة السَّوْق</b><br>impulsion de commande<br/><i>ID: 847</i>
+driving system	<b>نظام القيادة</b><br>système de pilotage<br/><i>ID: 848</i>
+drop dead halt	<b>توقف تام مفاجى</b><br>arrêt immédiat<br/><i>ID: 849</i>
+drop-in	<b>ظهور عفوي للثنائيات (أثناء القراءة والكتابة)</b><br>donnée parasite<br/><i>ID: 850</i>
+drum	<b>أسطوانة</b><br>tambour<br/><i>ID: 851</i>
+drum plotter	<b>راسمة أسطوانية</b><br>traceur à tambour<br/><i>ID: 852</i>
+dry run	<b>تشغيل تجريبي</b><br>vérification préliminaire<br/><i>ID: 853</i>
+dry running	<b>تشغيل اختباري</b><br>contrôle programmation sur papier<br/><i>ID: 854</i>
+dual	<b>على الورق</b><br>double<br/><i>ID: 855</i>
+dual recording	<b>تسجيل مزدوج</b><br>double<br/><i>ID: 856</i>
